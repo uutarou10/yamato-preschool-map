@@ -1,58 +1,2943 @@
-[
-  {
-    "id": 1,
-    "name": "大和保育園",
-    "type": "保育園",
-    "latitude": 35.4612,
-    "longitude": 139.4601
-  },
-  {
-    "id": 2,
-    "name": "つきみ野保育園",
-    "type": "保育園",
-    "latitude": 35.4523,
-    "longitude": 139.4712
-  },
-  {
-    "id": 3,
-    "name": "大和幼稚園",
-    "type": "幼稚園",
-    "latitude": 35.4648,
-    "longitude": 139.4553
-  },
-  {
-    "id": 4,
-    "name": "南林間保育園",
-    "type": "保育園",
-    "latitude": 35.4489,
-    "longitude": 139.4634
-  },
-  {
-    "id": 5,
-    "name": "鶴間幼稚園",
-    "type": "幼稚園",
-    "latitude": 35.4701,
-    "longitude": 139.4681
-  },
-  {
-    "id": 6,
-    "name": "桜丘保育園",
-    "type": "保育園",
-    "latitude": 35.4567,
-    "longitude": 139.4502
-  },
-  {
-    "id": 7,
-    "name": "中央林間幼稚園",
-    "type": "幼稚園",
-    "latitude": 35.4438,
-    "longitude": 139.4578
-  },
-  {
-    "id": 8,
-    "name": "深見保育園",
-    "type": "保育園",
-    "latitude": 35.4731,
-    "longitude": 139.4623
-  }
-]
+{
+  "lastUpdated": "2026-07",
+  "preschools": [
+    {
+      "id": 1,
+      "name": "緑野保育園",
+      "address": "神奈川県大和市中央林間西4-27-12",
+      "latitude": 35.50527,
+      "longitude": 139.43908,
+      "classes": {
+        "0": {
+          "type": "waiting",
+          "count": 1
+        },
+        "1": {
+          "type": "waiting",
+          "count": 1
+        },
+        "2": {
+          "type": "available",
+          "count": 2
+        },
+        "3": {
+          "type": "available",
+          "count": 4
+        },
+        "4": {
+          "type": "available",
+          "count": 1
+        },
+        "5": {
+          "type": "available",
+          "count": 1
+        }
+      }
+    },
+    {
+      "id": 2,
+      "name": "若葉保育園",
+      "address": "神奈川県大和市鶴間1-25-3",
+      "latitude": 35.48828,
+      "longitude": 139.45457,
+      "classes": {
+        "0": {
+          "type": "waiting",
+          "count": 2
+        },
+        "1": {
+          "type": "waiting",
+          "count": 3
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "available",
+          "count": 1
+        },
+        "5": {
+          "type": "waiting",
+          "count": 1
+        }
+      }
+    },
+    {
+      "id": 3,
+      "name": "草柳保育園",
+      "address": "神奈川県大和市中央6-8-27",
+      "latitude": 35.46249,
+      "longitude": 139.45902,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "waiting",
+          "count": 4
+        },
+        "2": {
+          "type": "waiting",
+          "count": 1
+        },
+        "3": {
+          "type": "waiting",
+          "count": 1
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "available",
+          "count": 1
+        }
+      }
+    },
+    {
+      "id": 4,
+      "name": "福田保育園",
+      "address": "神奈川県大和市福田8-22-5",
+      "latitude": 35.45328,
+      "longitude": 139.4597,
+      "classes": {
+        "0": {
+          "type": "waiting",
+          "count": 1
+        },
+        "1": {
+          "type": "waiting",
+          "count": 5
+        },
+        "2": {
+          "type": "waiting",
+          "count": 3
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "available",
+          "count": 1
+        },
+        "5": {
+          "type": "available",
+          "count": 2
+        }
+      }
+    },
+    {
+      "id": 5,
+      "name": "わらべ保育園",
+      "address": "神奈川県大和市下鶴間413-6",
+      "latitude": 35.51445,
+      "longitude": 139.46076,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "na"
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "available",
+          "count": 2
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "name": "つきみ野湘南保育園",
+      "address": "神奈川県大和市中央林間9-35-37",
+      "latitude": 35.5142,
+      "longitude": 139.4513,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "na"
+        },
+        "2": {
+          "type": "available",
+          "count": 1
+        },
+        "3": {
+          "type": "available",
+          "count": 2
+        },
+        "4": {
+          "type": "available",
+          "count": 1
+        },
+        "5": {
+          "type": "available",
+          "count": 3
+        }
+      }
+    },
+    {
+      "id": 7,
+      "name": "中央林間ハート保育園",
+      "address": "神奈川県大和市中央林間9丁目17-4",
+      "latitude": 35.512444,
+      "longitude": 139.447693,
+      "classes": {
+        "0": {
+          "type": "available",
+          "count": 1
+        },
+        "1": {
+          "type": "na"
+        },
+        "2": {
+          "type": "available",
+          "count": 2
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "available",
+          "count": 2
+        },
+        "5": {
+          "type": "available",
+          "count": 13
+        }
+      }
+    },
+    {
+      "id": 8,
+      "name": "スクルドエンジェル保育園 中央林間園",
+      "address": "神奈川県大和市中央林間9-17-1",
+      "latitude": 35.51232,
+      "longitude": 139.44791,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "waiting",
+          "count": 1
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "available",
+          "count": 6
+        },
+        "4": {
+          "type": "available",
+          "count": 3
+        },
+        "5": {
+          "type": "available",
+          "count": 4
+        }
+      }
+    },
+    {
+      "id": 9,
+      "name": "十六山保育園",
+      "address": "神奈川県大和市中央林間6-32-6",
+      "latitude": 35.512,
+      "longitude": 139.44386,
+      "classes": {
+        "0": {
+          "type": "available",
+          "count": 2
+        },
+        "1": {
+          "type": "na"
+        },
+        "2": {
+          "type": "available",
+          "count": 1
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 10,
+      "name": "つきみ野すこやか保育園",
+      "address": "神奈川県大和市下鶴間525",
+      "latitude": 35.51178,
+      "longitude": 139.45953,
+      "classes": {
+        "0": {
+          "type": "waiting",
+          "count": 3
+        },
+        "1": {
+          "type": "waiting",
+          "count": 2
+        },
+        "2": {
+          "type": "waiting",
+          "count": 1
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 11,
+      "name": "大和つきみ野駅前雲母保育園",
+      "address": "神奈川県大和市つきみ野5-8-6",
+      "latitude": 35.51084,
+      "longitude": 139.45805,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "na"
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "available",
+          "count": 3
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 12,
+      "name": "まなびの森保育園中央林間",
+      "address": "神奈川県大和市中央林間9-6-1",
+      "latitude": 35.51062,
+      "longitude": 139.45077,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "na"
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "available",
+          "count": 1
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 13,
+      "name": "木下の保育園中央林間",
+      "address": "神奈川県大和市中央林間4-4-3 小田急マルシェ中央林間4階",
+      "latitude": 35.508598,
+      "longitude": 139.444412,
+      "classes": {
+        "0": {
+          "type": "available",
+          "count": 1
+        },
+        "1": {
+          "type": "waiting",
+          "count": 1
+        },
+        "2": {
+          "type": "available",
+          "count": 1
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "available",
+          "count": 3
+        },
+        "5": {
+          "type": "available",
+          "count": 15
+        }
+      }
+    },
+    {
+      "id": 14,
+      "name": "大和中央林間雲母保育園",
+      "address": "神奈川県大和市中央林間5-1-20",
+      "latitude": 35.50931,
+      "longitude": 139.44384,
+      "classes": {
+        "0": {
+          "type": "waiting",
+          "count": 2
+        },
+        "1": {
+          "type": "waiting",
+          "count": 4
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "available",
+          "count": 1
+        },
+        "5": {
+          "type": "available",
+          "count": 4
+        }
+      }
+    },
+    {
+      "id": 15,
+      "name": "あーす保育園 中央林間",
+      "address": "神奈川県大和市中央林間4-15-15",
+      "latitude": 35.50844,
+      "longitude": 139.44662,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "na"
+        },
+        "2": {
+          "type": "available",
+          "count": 3
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "waiting",
+          "count": 1
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 16,
+      "name": "ほいくえん虹の子",
+      "address": "神奈川県大和市中央林間4-16-18",
+      "latitude": 35.50827,
+      "longitude": 139.44728,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "na"
+        },
+        "2": {
+          "type": "available",
+          "count": 2
+        },
+        "3": {
+          "type": "available",
+          "count": 2
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 17,
+      "name": "保育園まめわかば",
+      "address": "神奈川県大和市中央林間8-4-8",
+      "latitude": 35.50794,
+      "longitude": 139.45141,
+      "classes": {
+        "0": {
+          "type": "available",
+          "count": 4
+        },
+        "1": {
+          "type": "waiting",
+          "count": 2
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 18,
+      "name": "ヴィラまなびの森保育園中央林間",
+      "address": "神奈川県大和市中央林間8-4-39",
+      "latitude": 35.5083,
+      "longitude": 139.45309,
+      "classes": {
+        "0": {
+          "type": "waiting",
+          "count": 14
+        },
+        "1": {
+          "type": "waiting",
+          "count": 16
+        },
+        "2": {
+          "type": "waiting",
+          "count": 4
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 19,
+      "name": "キンダーガーデンりんかん",
+      "address": "神奈川県大和市中央林間3-27-7",
+      "latitude": 35.50722,
+      "longitude": 139.4383,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "na"
+        },
+        "2": {
+          "type": "waiting",
+          "count": 1
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "available",
+          "count": 2
+        },
+        "5": {
+          "type": "available",
+          "count": 3
+        }
+      }
+    },
+    {
+      "id": 20,
+      "name": "ナーサリースクールT&Y中央林間",
+      "address": "神奈川県大和市中央林間8-2-28",
+      "latitude": 35.50721,
+      "longitude": 139.45248,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "waiting",
+          "count": 3
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "available",
+          "count": 3
+        }
+      }
+    },
+    {
+      "id": 21,
+      "name": "あけぼの保育園",
+      "address": "神奈川県大和市中央林間3-1-16",
+      "latitude": 35.50611,
+      "longitude": 139.44392,
+      "classes": {
+        "0": {
+          "type": "available",
+          "count": 2
+        },
+        "1": {
+          "type": "waiting",
+          "count": 2
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "available",
+          "count": 1
+        },
+        "5": {
+          "type": "available",
+          "count": 1
+        }
+      }
+    },
+    {
+      "id": 22,
+      "name": "保育園おそらのぽっけ",
+      "address": "神奈川県大和市中央林間1-21-12",
+      "latitude": 35.50538,
+      "longitude": 139.442,
+      "classes": {
+        "0": {
+          "type": "waiting",
+          "count": 2
+        },
+        "1": {
+          "type": "na"
+        },
+        "2": {
+          "type": "waiting",
+          "count": 1
+        },
+        "3": {
+          "type": "available",
+          "count": 1
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 23,
+      "name": "もこもこ保育園",
+      "address": "神奈川県大和市中央林間4-21-3 リュミエール中央林間",
+      "latitude": 35.50566,
+      "longitude": 139.44672,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "waiting",
+          "count": 1
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 24,
+      "name": "まなびの森 中央林間もりのこ保育園",
+      "address": "神奈川県大和市中央林間西5-14-14",
+      "latitude": 35.50391,
+      "longitude": 139.43637,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "na"
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 25,
+      "name": "たんぽぽ保育園中央林間",
+      "address": "神奈川県大和市中央林間2-10-9",
+      "latitude": 35.50466813264736,
+      "longitude": 139.44646907233152,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "na"
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "available",
+          "count": 2
+        },
+        "4": {
+          "type": "available",
+          "count": 10
+        },
+        "5": {
+          "type": "available",
+          "count": 10
+        }
+      }
+    },
+    {
+      "id": 26,
+      "name": "たんぽぽ保育園中央林間分園",
+      "address": "神奈川県大和市中央林間3-18-4",
+      "latitude": 35.506538,
+      "longitude": 139.441818,
+      "classes": {
+        "0": {
+          "type": "available",
+          "count": 2
+        },
+        "1": {
+          "type": "na"
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 27,
+      "name": "大和つきみ野雲母保育園",
+      "address": "神奈川県大和市つきみ野3-14-1",
+      "latitude": 35.50553,
+      "longitude": 139.45631,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "waiting",
+          "count": 1
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 28,
+      "name": "みらいのこども保育園",
+      "address": "神奈川県大和市つきみ野1-13-3",
+      "latitude": 35.50435,
+      "longitude": 139.4596,
+      "classes": {
+        "0": {
+          "type": "waiting",
+          "count": 1
+        },
+        "1": {
+          "type": "waiting",
+          "count": 3
+        },
+        "2": {
+          "type": "waiting",
+          "count": 1
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 29,
+      "name": "モニカ保育園",
+      "address": "神奈川県大和市林間2-6-14",
+      "latitude": 35.50031,
+      "longitude": 139.44595,
+      "classes": {
+        "0": {
+          "type": "waiting",
+          "count": 2
+        },
+        "1": {
+          "type": "na"
+        },
+        "2": {
+          "type": "available",
+          "count": 2
+        },
+        "3": {
+          "type": "waiting",
+          "count": 1
+        },
+        "4": {
+          "type": "available",
+          "count": 1
+        },
+        "5": {
+          "type": "available",
+          "count": 1
+        }
+      }
+    },
+    {
+      "id": 30,
+      "name": "木の子保育園",
+      "address": "神奈川県大和市下鶴間1816-1",
+      "latitude": 35.49961,
+      "longitude": 139.45856,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "waiting",
+          "count": 3
+        },
+        "2": {
+          "type": "waiting",
+          "count": 3
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "available",
+          "count": 2
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 31,
+      "name": "あーす保育園 南林間",
+      "address": "神奈川県大和市下鶴間1783-300",
+      "latitude": 35.49966,
+      "longitude": 139.45286,
+      "classes": {
+        "0": {
+          "type": "available",
+          "count": 1
+        },
+        "1": {
+          "type": "waiting",
+          "count": 2
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "waiting",
+          "count": 1
+        },
+        "4": {
+          "type": "available",
+          "count": 1
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 32,
+      "name": "ふたば林間保育園",
+      "address": "神奈川県大和市林間2-1-1 南林間リバゲイン2階",
+      "latitude": 35.4968,
+      "longitude": 139.44801,
+      "classes": {
+        "0": {
+          "type": "available",
+          "count": 3
+        },
+        "1": {
+          "type": "waiting",
+          "count": 3
+        },
+        "2": {
+          "type": "available",
+          "count": 1
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "waiting",
+          "count": 1
+        },
+        "5": {
+          "type": "available",
+          "count": 2
+        }
+      }
+    },
+    {
+      "id": 33,
+      "name": "あっぷる園",
+      "address": "神奈川県大和市南林間1-8-3 南林間合同ビル2階",
+      "latitude": 35.49507,
+      "longitude": 139.44709,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "na"
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 34,
+      "name": "あっぷる園分園",
+      "address": "神奈川県大和市下鶴間2792-18",
+      "latitude": 35.49429,
+      "longitude": 139.45413,
+      "classes": {
+        "0": {
+          "type": "waiting",
+          "count": 2
+        },
+        "1": {
+          "type": "waiting",
+          "count": 1
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 35,
+      "name": "アスク南林間保育園",
+      "address": "神奈川県大和市林間1-3-27",
+      "latitude": 35.49455,
+      "longitude": 139.44954,
+      "classes": {
+        "0": {
+          "type": "waiting",
+          "count": 2
+        },
+        "1": {
+          "type": "waiting",
+          "count": 8
+        },
+        "2": {
+          "type": "waiting",
+          "count": 1
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 36,
+      "name": "南林間保育園",
+      "address": "神奈川県大和市南林間7-21-26",
+      "latitude": 35.4934,
+      "longitude": 139.43616,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "na"
+        },
+        "2": {
+          "type": "waiting",
+          "count": 2
+        },
+        "3": {
+          "type": "waiting",
+          "count": 1
+        },
+        "4": {
+          "type": "available",
+          "count": 1
+        },
+        "5": {
+          "type": "available",
+          "count": 4
+        }
+      }
+    },
+    {
+      "id": 37,
+      "name": "アスク鶴間保育園",
+      "address": "神奈川県大和市下鶴間2785-10",
+      "latitude": 35.49346,
+      "longitude": 139.45615,
+      "classes": {
+        "0": {
+          "type": "waiting",
+          "count": 2
+        },
+        "1": {
+          "type": "waiting",
+          "count": 6
+        },
+        "2": {
+          "type": "waiting",
+          "count": 1
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "waiting",
+          "count": 1
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 38,
+      "name": "大和南林間雲母保育園",
+      "address": "神奈川県大和市南林間1-13-6",
+      "latitude": 35.49265,
+      "longitude": 139.44742,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "waiting",
+          "count": 2
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 39,
+      "name": "保育園おひさまのほっぺ",
+      "address": "神奈川県大和市下鶴間2748-2",
+      "latitude": 35.49232,
+      "longitude": 139.46412,
+      "classes": {
+        "0": {
+          "type": "available",
+          "count": 1
+        },
+        "1": {
+          "type": "waiting",
+          "count": 4
+        },
+        "2": {
+          "type": "waiting",
+          "count": 1
+        },
+        "3": {
+          "type": "available",
+          "count": 1
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "available",
+          "count": 3
+        }
+      }
+    },
+    {
+      "id": 40,
+      "name": "大和ひまわり保育園",
+      "address": "神奈川県大和市西鶴間1-14-9 1-2階",
+      "latitude": 35.48997,
+      "longitude": 139.45014,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "na"
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "waiting",
+          "count": 1
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "available",
+          "count": 1
+        }
+      }
+    },
+    {
+      "id": 41,
+      "name": "大和ひまわり保育園分園",
+      "address": "神奈川県大和市西鶴間1-4-3 1階",
+      "latitude": 35.49089,
+      "longitude": 139.44988,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "waiting",
+          "count": 2
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 42,
+      "name": "西鶴間保育園",
+      "address": "神奈川県大和市西鶴間4-12-34",
+      "latitude": 35.48555,
+      "longitude": 139.44533,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "na"
+        },
+        "2": {
+          "type": "waiting",
+          "count": 3
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 43,
+      "name": "西鶴間保育園分園",
+      "address": "神奈川県大和市西鶴間4-12-33 ライラックプラザ1階",
+      "latitude": 35.485748,
+      "longitude": 139.444839,
+      "classes": {
+        "0": {
+          "type": "waiting",
+          "count": 4
+        },
+        "1": {
+          "type": "waiting",
+          "count": 9
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 44,
+      "name": "若草保育園",
+      "address": "神奈川県大和市西鶴間8-4-20",
+      "latitude": 35.48513,
+      "longitude": 139.4402,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "na"
+        },
+        "2": {
+          "type": "waiting",
+          "count": 2
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "available",
+          "count": 1
+        }
+      }
+    },
+    {
+      "id": 45,
+      "name": "アスク大和東保育園",
+      "address": "神奈川県大和市大和東2-7-11",
+      "latitude": 35.47349,
+      "longitude": 139.46039,
+      "classes": {
+        "0": {
+          "type": "waiting",
+          "count": 9
+        },
+        "1": {
+          "type": "waiting",
+          "count": 12
+        },
+        "2": {
+          "type": "waiting",
+          "count": 2
+        },
+        "3": {
+          "type": "waiting",
+          "count": 5
+        },
+        "4": {
+          "type": "waiting",
+          "count": 1
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 46,
+      "name": "深見台保育園",
+      "address": "神奈川県大和市深見台4-10-23",
+      "latitude": 35.47374,
+      "longitude": 139.46686,
+      "classes": {
+        "0": {
+          "type": "waiting",
+          "count": 1
+        },
+        "1": {
+          "type": "waiting",
+          "count": 4
+        },
+        "2": {
+          "type": "available",
+          "count": 1
+        },
+        "3": {
+          "type": "waiting",
+          "count": 5
+        },
+        "4": {
+          "type": "available",
+          "count": 1
+        },
+        "5": {
+          "type": "waiting",
+          "count": 1
+        }
+      }
+    },
+    {
+      "id": 47,
+      "name": "さくらの森保育園",
+      "address": "神奈川県大和市桜森3-5-25",
+      "latitude": 35.47224,
+      "longitude": 139.44082,
+      "classes": {
+        "0": {
+          "type": "waiting",
+          "count": 4
+        },
+        "1": {
+          "type": "waiting",
+          "count": 12
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "available",
+          "count": 1
+        },
+        "4": {
+          "type": "waiting",
+          "count": 1
+        },
+        "5": {
+          "type": "waiting",
+          "count": 2
+        }
+      }
+    },
+    {
+      "id": 48,
+      "name": "さくらの森保育園分園",
+      "address": "神奈川県大和市桜森3-4-13 桜森スクエア3 1階",
+      "latitude": 35.47248,
+      "longitude": 139.44138,
+      "classes": {
+        "0": {
+          "type": "waiting",
+          "count": 2
+        },
+        "1": {
+          "type": "waiting",
+          "count": 7
+        },
+        "2": {
+          "type": "waiting",
+          "count": 1
+        },
+        "3": {
+          "type": "available",
+          "count": 1
+        },
+        "4": {
+          "type": "available",
+          "count": 1
+        },
+        "5": {
+          "type": "waiting",
+          "count": 1
+        }
+      }
+    },
+    {
+      "id": 49,
+      "name": "大和はないろ保育園",
+      "address": "神奈川県大和市中央3-1-6",
+      "latitude": 35.47043,
+      "longitude": 139.45701,
+      "classes": {
+        "0": {
+          "type": "waiting",
+          "count": 1
+        },
+        "1": {
+          "type": "na"
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "waiting",
+          "count": 1
+        },
+        "5": {
+          "type": "available",
+          "count": 3
+        }
+      }
+    },
+    {
+      "id": 50,
+      "name": "さなぎっこ保育園",
+      "address": "神奈川県大和市大和東3-7-2",
+      "latitude": 35.47286,
+      "longitude": 139.46315,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "waiting",
+          "count": 1
+        },
+        "2": {
+          "type": "waiting",
+          "count": 1
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 51,
+      "name": "大和オハナ保育園",
+      "address": "神奈川県大和市大和東1-6-7 木曽ビル2階",
+      "latitude": 35.47103,
+      "longitude": 139.46376,
+      "classes": {
+        "0": {
+          "type": "waiting",
+          "count": 2
+        },
+        "1": {
+          "type": "waiting",
+          "count": 5
+        },
+        "2": {
+          "type": "waiting",
+          "count": 1
+        },
+        "3": {
+          "type": "waiting",
+          "count": 2
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "available",
+          "count": 1
+        }
+      }
+    },
+    {
+      "id": 52,
+      "name": "パレット保育園・大和",
+      "address": "神奈川県大和市大和東1-7-22 ますみビル1-3階",
+      "latitude": 35.47038,
+      "longitude": 139.46324,
+      "classes": {
+        "0": {
+          "type": "waiting",
+          "count": 2
+        },
+        "1": {
+          "type": "waiting",
+          "count": 6
+        },
+        "2": {
+          "type": "waiting",
+          "count": 1
+        },
+        "3": {
+          "type": "waiting",
+          "count": 1
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 53,
+      "name": "とこちゃん保育園",
+      "address": "神奈川県大和市大和南1-16-25",
+      "latitude": 35.46837,
+      "longitude": 139.46728,
+      "classes": {
+        "0": {
+          "type": "waiting",
+          "count": 3
+        },
+        "1": {
+          "type": "waiting",
+          "count": 2
+        },
+        "2": {
+          "type": "waiting",
+          "count": 2
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "available",
+          "count": 1
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 54,
+      "name": "アスク大和南保育園",
+      "address": "神奈川県大和市大和南2-2-9",
+      "latitude": 35.46811,
+      "longitude": 139.464,
+      "classes": {
+        "0": {
+          "type": "waiting",
+          "count": 4
+        },
+        "1": {
+          "type": "waiting",
+          "count": 10
+        },
+        "2": {
+          "type": "waiting",
+          "count": 5
+        },
+        "3": {
+          "type": "waiting",
+          "count": 4
+        },
+        "4": {
+          "type": "waiting",
+          "count": 2
+        },
+        "5": {
+          "type": "waiting",
+          "count": 1
+        }
+      }
+    },
+    {
+      "id": 55,
+      "name": "アスク大和保育園",
+      "address": "神奈川県大和市中央1-4-19 2階",
+      "latitude": 35.4679,
+      "longitude": 139.46114,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "waiting",
+          "count": 2
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 56,
+      "name": "公私連携型保育所 ななつぼし",
+      "address": "神奈川県大和市中央1-5-14",
+      "latitude": 35.4665,
+      "longitude": 139.46289,
+      "classes": {
+        "0": {
+          "type": "waiting",
+          "count": 2
+        },
+        "1": {
+          "type": "waiting",
+          "count": 2
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 57,
+      "name": "大和深見台雲母保育園",
+      "address": "神奈川県大和市深見台1-7-2",
+      "latitude": 35.46558,
+      "longitude": 139.46725,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "na"
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "waiting",
+          "count": 1
+        },
+        "5": {
+          "type": "available",
+          "count": 3
+        }
+      }
+    },
+    {
+      "id": 58,
+      "name": "キンダーガーデンやまと",
+      "address": "神奈川県大和市中央6-1-5",
+      "latitude": 35.46516,
+      "longitude": 139.46063,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "waiting",
+          "count": 3
+        },
+        "2": {
+          "type": "available",
+          "count": 1
+        },
+        "3": {
+          "type": "waiting",
+          "count": 2
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 59,
+      "name": "桜ヶ丘はないろ保育園",
+      "address": "神奈川県大和市福田2-33-6",
+      "latitude": 35.4497,
+      "longitude": 139.46221,
+      "classes": {
+        "0": {
+          "type": "waiting",
+          "count": 3
+        },
+        "1": {
+          "type": "waiting",
+          "count": 2
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "waiting",
+          "count": 3
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "available",
+          "count": 1
+        }
+      }
+    },
+    {
+      "id": 60,
+      "name": "桜ヶ丘ゆめいろ保育園",
+      "address": "神奈川県大和市福田5506-2 ドルチェ桜ヶ丘A棟1階",
+      "latitude": 35.44903,
+      "longitude": 139.46598,
+      "classes": {
+        "0": {
+          "type": "waiting",
+          "count": 5
+        },
+        "1": {
+          "type": "waiting",
+          "count": 1
+        },
+        "2": {
+          "type": "waiting",
+          "count": 2
+        },
+        "3": {
+          "type": "waiting",
+          "count": 2
+        },
+        "4": {
+          "type": "available",
+          "count": 3
+        },
+        "5": {
+          "type": "available",
+          "count": 4
+        }
+      }
+    },
+    {
+      "id": 61,
+      "name": "もみの木保育園",
+      "address": "神奈川県大和市福田5-17-1",
+      "latitude": 35.44259,
+      "longitude": 139.46339,
+      "classes": {
+        "0": {
+          "type": "waiting",
+          "count": 2
+        },
+        "1": {
+          "type": "waiting",
+          "count": 7
+        },
+        "2": {
+          "type": "waiting",
+          "count": 1
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "waiting",
+          "count": 1
+        },
+        "5": {
+          "type": "available",
+          "count": 1
+        }
+      }
+    },
+    {
+      "id": 62,
+      "name": "渋谷保育園",
+      "address": "神奈川県大和市福田6002",
+      "latitude": 35.4341,
+      "longitude": 139.45642,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "waiting",
+          "count": 6
+        },
+        "2": {
+          "type": "waiting",
+          "count": 1
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "waiting",
+          "count": 2
+        },
+        "5": {
+          "type": "waiting",
+          "count": 1
+        }
+      }
+    },
+    {
+      "id": 63,
+      "name": "大和高座渋谷雲母保育園",
+      "address": "神奈川県大和市下和田1248-2",
+      "latitude": 35.43466,
+      "longitude": 139.4672,
+      "classes": {
+        "0": {
+          "type": "waiting",
+          "count": 1
+        },
+        "1": {
+          "type": "waiting",
+          "count": 3
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "waiting",
+          "count": 1
+        },
+        "4": {
+          "type": "available",
+          "count": 1
+        },
+        "5": {
+          "type": "available",
+          "count": 1
+        }
+      }
+    },
+    {
+      "id": 64,
+      "name": "まなびの森 高座渋谷もりのこ保育園",
+      "address": "神奈川県大和市渋谷4-6-7",
+      "latitude": 35.43384,
+      "longitude": 139.46092,
+      "classes": {
+        "0": {
+          "type": "waiting",
+          "count": 4
+        },
+        "1": {
+          "type": "waiting",
+          "count": 6
+        },
+        "2": {
+          "type": "waiting",
+          "count": 1
+        },
+        "3": {
+          "type": "waiting",
+          "count": 2
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 65,
+      "name": "高座渋谷ゆめいろ保育園",
+      "address": "神奈川県大和市渋谷6-12-2 ラ・プリマステラ2階",
+      "latitude": 35.43287,
+      "longitude": 139.46547,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "na"
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 66,
+      "name": "スクルドエンジェル保育園 高等町園",
+      "address": "神奈川県大和市渋谷8-14-12",
+      "latitude": 35.43201,
+      "longitude": 139.4619,
+      "classes": {
+        "0": {
+          "type": "waiting",
+          "count": 5
+        },
+        "1": {
+          "type": "waiting",
+          "count": 6
+        },
+        "2": {
+          "type": "waiting",
+          "count": 1
+        },
+        "3": {
+          "type": "waiting",
+          "count": 1
+        },
+        "4": {
+          "type": "available",
+          "count": 2
+        },
+        "5": {
+          "type": "waiting",
+          "count": 1
+        }
+      }
+    },
+    {
+      "id": 67,
+      "name": "下和田保育園",
+      "address": "神奈川県大和市下和田262",
+      "latitude": 35.42832,
+      "longitude": 139.47221,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "na"
+        },
+        "2": {
+          "type": "waiting",
+          "count": 1
+        },
+        "3": {
+          "type": "available",
+          "count": 1
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "available",
+          "count": 1
+        }
+      }
+    },
+    {
+      "id": 68,
+      "name": "聖セシリアこども園",
+      "address": "神奈川県大和市南林間3-10-1",
+      "latitude": 35.4990491095647,
+      "longitude": 139.44301125217876,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "waiting",
+          "count": 5
+        },
+        "2": {
+          "type": "waiting",
+          "count": 1
+        },
+        "3": {
+          "type": "waiting",
+          "count": 4
+        },
+        "4": {
+          "type": "available",
+          "count": 2
+        },
+        "5": {
+          "type": "available",
+          "count": 5
+        }
+      }
+    },
+    {
+      "id": 69,
+      "name": "認定こども園 高座みどり幼稚園",
+      "address": "神奈川県大和市南林間2-14-8",
+      "latitude": 35.49626,
+      "longitude": 139.44498,
+      "classes": {
+        "0": {
+          "type": "waiting",
+          "count": 4
+        },
+        "1": {
+          "type": "waiting",
+          "count": 4
+        },
+        "2": {
+          "type": "waiting",
+          "count": 5
+        },
+        "3": {
+          "type": "waiting",
+          "count": 4
+        },
+        "4": {
+          "type": "waiting",
+          "count": 5
+        },
+        "5": {
+          "type": "waiting",
+          "count": 5
+        }
+      }
+    },
+    {
+      "id": 70,
+      "name": "認定こども園 中央林間幼稚園",
+      "address": "神奈川県大和市中央林間6-7-13",
+      "latitude": 35.51102,
+      "longitude": 139.44607,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "na"
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "waiting",
+          "count": 5
+        },
+        "4": {
+          "type": "waiting",
+          "count": 5
+        },
+        "5": {
+          "type": "waiting",
+          "count": 3
+        }
+      }
+    },
+    {
+      "id": 71,
+      "name": "認定こども園 つきみ野幼稚園",
+      "address": "神奈川県大和市中央林間8-14-21",
+      "latitude": 35.509914,
+      "longitude": 139.453018,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "na"
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "waiting",
+          "count": 16
+        },
+        "4": {
+          "type": "waiting",
+          "count": 5
+        },
+        "5": {
+          "type": "waiting",
+          "count": 8
+        }
+      }
+    },
+    {
+      "id": 72,
+      "name": "認定こども園 やなぎ幼稚園",
+      "address": "神奈川県大和市中央5-9-5",
+      "latitude": 35.46608,
+      "longitude": 139.45688,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "na"
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "waiting",
+          "count": 7
+        },
+        "4": {
+          "type": "waiting",
+          "count": 10
+        },
+        "5": {
+          "type": "waiting",
+          "count": 1
+        }
+      }
+    },
+    {
+      "id": 73,
+      "name": "保育ルームFelice中央林間園",
+      "address": "神奈川県大和市中央林間6-2-12",
+      "latitude": 35.51046,
+      "longitude": 139.44453,
+      "classes": {
+        "0": {
+          "type": "available",
+          "count": 2
+        },
+        "1": {
+          "type": "waiting",
+          "count": 2
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 74,
+      "name": "とこちゃん おむすび保育園",
+      "address": "神奈川県大和市中央林間8-25-8 LAPLA中央林間ビル206号",
+      "latitude": 35.50939,
+      "longitude": 139.44927,
+      "classes": {
+        "0": {
+          "type": "available",
+          "count": 2
+        },
+        "1": {
+          "type": "waiting",
+          "count": 1
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 75,
+      "name": "大和湘南保育園",
+      "address": "神奈川県大和市中央林間3-23-12 パークアベニュー1階",
+      "latitude": 35.50836,
+      "longitude": 139.43979,
+      "classes": {
+        "0": {
+          "type": "available",
+          "count": 4
+        },
+        "1": {
+          "type": "na"
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 76,
+      "name": "まあむベイビィズ中央林間",
+      "address": "神奈川県大和市中央林間4-29-35 サラサン中央林間1階",
+      "latitude": 35.50511,
+      "longitude": 139.44878,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "na"
+        },
+        "2": {
+          "type": "available",
+          "count": 1
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 77,
+      "name": "アミー保育園つきみ野園",
+      "address": "神奈川県大和市つきみ野1-6-9",
+      "latitude": 35.5033,
+      "longitude": 139.4571,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "na"
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 78,
+      "name": "マザーグースつきみ野保育園",
+      "address": "神奈川県大和市つきみ野1-6-9",
+      "latitude": 35.50324,
+      "longitude": 139.45712,
+      "classes": {
+        "0": {
+          "type": "available",
+          "count": 2
+        },
+        "1": {
+          "type": "na"
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 79,
+      "name": "みらいみなみりんかん保育園",
+      "address": "神奈川県大和市南林間2-3-14",
+      "latitude": 35.497448,
+      "longitude": 139.446594,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "na"
+        },
+        "2": {
+          "type": "available",
+          "count": 2
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 80,
+      "name": "プリンス保育園南林間",
+      "address": "神奈川県大和市林間2-1-25 ルックハイツ南林間201",
+      "latitude": 35.49725,
+      "longitude": 139.44757,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "waiting",
+          "count": 1
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 81,
+      "name": "はなえみ保育園 南林間",
+      "address": "神奈川県大和市林間1-20-13 シーザースパレス103",
+      "latitude": 35.498169,
+      "longitude": 139.451492,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "na"
+        },
+        "2": {
+          "type": "available",
+          "count": 2
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 82,
+      "name": "保育ルームFelice大和園",
+      "address": "神奈川県大和市西鶴間1-8-2 ドルチェK1階",
+      "latitude": 35.49208,
+      "longitude": 139.44866,
+      "classes": {
+        "0": {
+          "type": "available",
+          "count": 2
+        },
+        "1": {
+          "type": "na"
+        },
+        "2": {
+          "type": "available",
+          "count": 1
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 83,
+      "name": "あおば保育園",
+      "address": "神奈川県大和市鶴間2-3-22 ヴェルドミール南林間1階",
+      "latitude": 35.49134,
+      "longitude": 139.45044,
+      "classes": {
+        "0": {
+          "type": "available",
+          "count": 3
+        },
+        "1": {
+          "type": "na"
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 84,
+      "name": "さくらのつぼみ保育園",
+      "address": "神奈川県大和市上草柳176-4 ヴェルドミール103",
+      "latitude": 35.4751,
+      "longitude": 139.44064,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "na"
+        },
+        "2": {
+          "type": "waiting",
+          "count": 1
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 85,
+      "name": "よつばベビーななせ",
+      "address": "神奈川県大和市大和東3-15-5",
+      "latitude": 35.47461,
+      "longitude": 139.46242,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "waiting",
+          "count": 2
+        },
+        "2": {
+          "type": "available",
+          "count": 1
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 86,
+      "name": "大和YMCA保育園",
+      "address": "神奈川県大和市大和東3-3-16",
+      "latitude": 35.47193,
+      "longitude": 139.46386,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "na"
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 87,
+      "name": "ぽとふ大和",
+      "address": "神奈川県大和市中央2-6-17",
+      "latitude": 35.47184,
+      "longitude": 139.45834,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "na"
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 88,
+      "name": "ぽとふ大和 第2",
+      "address": "神奈川県大和市中央2-6-17 2階",
+      "latitude": 35.47181,
+      "longitude": 139.45828,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "na"
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 89,
+      "name": "とこちゃん のりまき保育園",
+      "address": "神奈川県大和市深見台1-5-4",
+      "latitude": 35.46833,
+      "longitude": 139.46124,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "na"
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 90,
+      "name": "とこちゃん おだんご保育園",
+      "address": "神奈川県大和市深見台1-5-4",
+      "latitude": 35.46826,
+      "longitude": 139.46126,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "na"
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 91,
+      "name": "はひふへ保育園 さくらがおか園",
+      "address": "神奈川県大和市福田2-4-1 サンモール桜ヶ丘1階",
+      "latitude": 35.44959,
+      "longitude": 139.46542,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "waiting",
+          "count": 1
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 92,
+      "name": "はひふへ保育園 かみわだ園",
+      "address": "神奈川県大和市上和田1800-3 第二セゾン松本1階",
+      "latitude": 35.44701,
+      "longitude": 139.46686,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "waiting",
+          "count": 1
+        },
+        "2": {
+          "type": "available",
+          "count": 2
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 93,
+      "name": "モミヤマ保育所",
+      "address": "神奈川県大和市福田5-17-2",
+      "latitude": 35.44199,
+      "longitude": 139.46309,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "waiting",
+          "count": 4
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 94,
+      "name": "スクルドエンジェル保育園 大和代官園",
+      "address": "神奈川県大和市代官2-6-12 レインボービル2階",
+      "latitude": 35.43976,
+      "longitude": 139.45792,
+      "classes": {
+        "0": {
+          "type": "waiting",
+          "count": 1
+        },
+        "1": {
+          "type": "waiting",
+          "count": 2
+        },
+        "2": {
+          "type": "available",
+          "count": 2
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 95,
+      "name": "なないろ保育園",
+      "address": "神奈川県大和市渋谷6-12-5 保田ビル2階",
+      "latitude": 35.43282,
+      "longitude": 139.46527,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "na"
+        },
+        "2": {
+          "type": "available",
+          "count": 1
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 96,
+      "name": "スクルドエンジェル保育園 高座渋谷園",
+      "address": "神奈川県大和市渋谷5-38-3",
+      "latitude": 35.43282,
+      "longitude": 139.46245,
+      "classes": {
+        "0": {
+          "type": "waiting",
+          "count": 2
+        },
+        "1": {
+          "type": "waiting",
+          "count": 1
+        },
+        "2": {
+          "type": "waiting",
+          "count": 1
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 97,
+      "name": "アートチャイルドケア大和第2くれよん保育園",
+      "address": "神奈川県大和市渋谷7-1-6 佐藤ビル2階",
+      "latitude": 35.43267,
+      "longitude": 139.46618,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "waiting",
+          "count": 1
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 98,
+      "name": "アートチャイルドケア大和くれよん保育園",
+      "address": "神奈川県大和市渋谷7-8-4",
+      "latitude": 35.43166,
+      "longitude": 139.46603,
+      "classes": {
+        "0": {
+          "type": "na"
+        },
+        "1": {
+          "type": "waiting",
+          "count": 1
+        },
+        "2": {
+          "type": "waiting",
+          "count": 1
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    },
+    {
+      "id": 99,
+      "name": "ハミングきっず",
+      "address": "神奈川県大和市下和田763-4",
+      "latitude": 35.42539,
+      "longitude": 139.46826,
+      "classes": {
+        "0": {
+          "type": "waiting",
+          "count": 2
+        },
+        "1": {
+          "type": "waiting",
+          "count": 1
+        },
+        "2": {
+          "type": "na"
+        },
+        "3": {
+          "type": "na"
+        },
+        "4": {
+          "type": "na"
+        },
+        "5": {
+          "type": "na"
+        }
+      }
+    }
+  ]
+}
