@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "name": "大和保育園",
+    "type": "保育園",
+    "latitude": 35.4612,
+    "longitude": 139.4601
+  },
+  {
+    "id": 2,
+    "name": "つきみ野保育園",
+    "type": "保育園",
+    "latitude": 35.4523,
+    "longitude": 139.4712
+  },
+  {
+    "id": 3,
+    "name": "大和幼稚園",
+    "type": "幼稚園",
+    "latitude": 35.4648,
+    "longitude": 139.4553
+  },
+  {
+    "id": 4,
+    "name": "南林間保育園",
+    "type": "保育園",
+    "latitude": 35.4489,
+    "longitude": 139.4634
+  },
+  {
+    "id": 5,
+    "name": "鶴間幼稚園",
+    "type": "幼稚園",
+    "latitude": 35.4701,
+    "longitude": 139.4681
+  },
+  {
+    "id": 6,
+    "name": "桜丘保育園",
+    "type": "保育園",
+    "latitude": 35.4567,
+    "longitude": 139.4502
+  },
+  {
+    "id": 7,
+    "name": "中央林間幼稚園",
+    "type": "幼稚園",
+    "latitude": 35.4438,
+    "longitude": 139.4578
+  },
+  {
+    "id": 8,
+    "name": "深見保育園",
+    "type": "保育園",
+    "latitude": 35.4731,
+    "longitude": 139.4623
+  }
+]
