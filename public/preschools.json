@@ -1,58 +1,95 @@
-[
-  {
-    "id": 1,
-    "name": "大和保育園",
-    "type": "保育園",
-    "latitude": 35.4612,
-    "longitude": 139.4601
-  },
-  {
-    "id": 2,
-    "name": "つきみ野保育園",
-    "type": "保育園",
-    "latitude": 35.4523,
-    "longitude": 139.4712
-  },
-  {
-    "id": 3,
-    "name": "大和幼稚園",
-    "type": "幼稚園",
-    "latitude": 35.4648,
-    "longitude": 139.4553
-  },
-  {
-    "id": 4,
-    "name": "南林間保育園",
-    "type": "保育園",
-    "latitude": 35.4489,
-    "longitude": 139.4634
-  },
-  {
-    "id": 5,
-    "name": "鶴間幼稚園",
-    "type": "幼稚園",
-    "latitude": 35.4701,
-    "longitude": 139.4681
-  },
-  {
-    "id": 6,
-    "name": "桜丘保育園",
-    "type": "保育園",
-    "latitude": 35.4567,
-    "longitude": 139.4502
-  },
-  {
-    "id": 7,
-    "name": "中央林間幼稚園",
-    "type": "幼稚園",
-    "latitude": 35.4438,
-    "longitude": 139.4578
-  },
-  {
-    "id": 8,
-    "name": "深見保育園",
-    "type": "保育園",
-    "latitude": 35.4731,
-    "longitude": 139.4623
-  }
-]
+{
+  "lastUpdated": "2026-06",
+  "preschools": [
+    {
+      "id": 1,
+      "name": "大和保育園",
+      "address": "神奈川県大和市深見3-1-1",
+      "latitude": 35.4612,
+      "longitude": 139.4601,
+      "classes": {
+        "0": { "type": "available", "count": 2 },
+        "1": { "type": "waiting", "count": 5 },
+        "2": { "type": "available", "count": 1 },
+        "3": { "type": "na" },
+        "4": { "type": "waiting", "count": 3 },
+        "5": { "type": "na" }
+      }
+    },
+    {
+      "id": 2,
+      "name": "つきみ野保育園",
+      "address": "神奈川県大和市つきみ野7-4-1",
+      "latitude": 35.4523,
+      "longitude": 139.4712,
+      "classes": {
+        "0": { "type": "waiting", "count": 8 },
+        "1": { "type": "available", "count": 3 },
+        "2": { "type": "waiting", "count": 2 },
+        "3": { "type": "available", "count": 4 },
+        "4": { "type": "na" },
+        "5": { "type": "na" }
+      }
+    },
+    {
+      "id": 3,
+      "name": "南林間保育園",
+      "address": "神奈川県大和市南林間3-11-6",
+      "latitude": 35.4489,
+      "longitude": 139.4634,
+      "classes": {
+        "0": { "type": "na" },
+        "1": { "type": "waiting", "count": 6 },
+        "2": { "type": "available", "count": 2 },
+        "3": { "type": "waiting", "count": 1 },
+        "4": { "type": "available", "count": 3 },
+        "5": { "type": "na" }
+      }
+    },
+    {
+      "id": 4,
+      "name": "桜丘保育園",
+      "address": "神奈川県大和市桜丘1-7-21",
+      "latitude": 35.4567,
+      "longitude": 139.4502,
+      "classes": {
+        "0": { "type": "available", "count": 1 },
+        "1": { "type": "available", "count": 2 },
+        "2": { "type": "na" },
+        "3": { "type": "available", "count": 1 },
+        "4": { "type": "waiting", "count": 4 },
+        "5": { "type": "waiting", "count": 2 }
+      }
+    },
+    {
+      "id": 5,
+      "name": "深見保育園",
+      "address": "神奈川県大和市深見2-4-5",
+      "latitude": 35.4731,
+      "longitude": 139.4623,
+      "classes": {
+        "0": { "type": "waiting", "count": 12 },
+        "1": { "type": "waiting", "count": 7 },
+        "2": { "type": "waiting", "count": 3 },
+        "3": { "type": "available", "count": 2 },
+        "4": { "type": "available", "count": 1 },
+        "5": { "type": "na" }
+      }
+    },
+    {
+      "id": 6,
+      "name": "中央林間保育園",
+      "address": "神奈川県大和市中央林間2-11-1",
+      "latitude": 35.4438,
+      "longitude": 139.4578,
+      "classes": {
+        "0": { "type": "na" },
+        "1": { "type": "na" },
+        "2": { "type": "available", "count": 3 },
+        "3": { "type": "available", "count": 2 },
+        "4": { "type": "available", "count": 1 },
+        "5": { "type": "waiting", "count": 2 }
+      }
+    }
+  ]
+}

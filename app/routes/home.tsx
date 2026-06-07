@@ -1,40 +1,267 @@
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import Map, { Marker } from "react-map-gl/maplibre";
+import { useSearchParams } from "react-router";
 import type { Route } from "./+types/home";
 
 export function meta(_: Route.MetaArgs) {
   return [
     { title: "大和市保育園マップ" },
-    { name: "description", content: "大和市の保育園・幼稚園の位置を地図上で確認できます。" },
+    { name: "description", content: "大和市の保育園の空き・待ち状況を地図上でご確認いただけます。" },
   ];
 }
 
-type PreschoolType = "保育園" | "幼稚園";
+// ─── Types ───────────────────────────────────────────────────────────────────
+
+type ClassEntry =
+  | { type: "available"; count: number }
+  | { type: "waiting"; count: number }
+  | { type: "na" };
+
+type AgeKey = "0" | "1" | "2" | "3" | "4" | "5";
 
 type Preschool = {
   id: number;
   name: string;
-  type: PreschoolType;
+  address: string;
   latitude: number;
   longitude: number;
+  classes: Record<AgeKey, ClassEntry>;
 };
 
-// 施設種別ごとのマーカー色
-const MARKER_COLOR: Record<PreschoolType, string> = {
-  保育園: "#3b82f6",
-  幼稚園: "#f59e0b",
+type PreschoolsData = {
+  lastUpdated: string;
+  preschools: Preschool[];
 };
 
-const YAMATO_CENTER = { longitude: 139.4628, latitude: 35.4589 };
+// ─── Constants & helpers ─────────────────────────────────────────────────────
+
+const YAMATO_CENTER = { longitude: 139.4628, latitude: 35.4589 } as const;
+const AGE_KEYS: readonly AgeKey[] = ["0", "1", "2", "3", "4", "5"];
+
+function parseAge(value: string | null): AgeKey | null {
+  if (value !== null && (AGE_KEYS as readonly string[]).includes(value)) {
+    return value as AgeKey;
+  }
+  return null;
+}
+
+function getPinColor(preschool: Preschool, selectedAge: AgeKey | null): string {
+  if (!selectedAge) return "#9ca3af";
+  const entry = preschool.classes[selectedAge];
+  if (entry.type === "available") return "#3b82f6";
+  if (entry.type === "waiting") return "#f97316";
+  return "#9ca3af";
+}
+
+function getPinLabel(preschool: Preschool, selectedAge: AgeKey | null): string | null {
+  if (!selectedAge) return null;
+  const entry = preschool.classes[selectedAge];
+  if (entry.type === "available" || entry.type === "waiting") {
+    return String(entry.count);
+  }
+  return null;
+}
+
+// ─── Sub-components ──────────────────────────────────────────────────────────
+
+function PinIcon({ color, label }: { color: string; label: string | null }) {
+  const fontSize = label && label.length > 1 ? 10 : 13;
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 32 42"
+      width={32}
+      height={42}
+      aria-hidden="true"
+      style={{
+        filter: "drop-shadow(0 2px 3px rgba(0,0,0,0.3))",
+        cursor: "pointer",
+        display: "block",
+      }}
+    >
+      <path
+        d="M16 0C7.163 0 0 7.163 0 16c0 9.941 14.066 23.896 15.417 25.207a.833.833 0 001.166 0C17.934 39.896 32 25.941 32 16 32 7.163 24.837 0 16 0z"
+        fill={color}
+      />
+      {label && (
+        <text
+          x="16"
+          y="15"
+          textAnchor="middle"
+          dominantBaseline="central"
+          fill="white"
+          fontSize={fontSize}
+          fontWeight="bold"
+          fontFamily="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+        >
+          {label}
+        </text>
+      )}
+    </svg>
+  );
+}
+
+const LEGEND_ITEMS = [
+  { color: "#3b82f6", label: "空きあり" },
+  { color: "#f97316", label: "待ちあり" },
+  { color: "#9ca3af", label: "対象クラスなし" },
+] as const;
+
+function LegendBox() {
+  return (
+    <div className="bg-white rounded-xl shadow-xl px-4 py-3 text-sm space-y-1.5">
+      {LEGEND_ITEMS.map(({ color, label }) => (
+        <div key={label} className="flex items-center gap-2">
+          <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true">
+            <circle cx="6" cy="6" r="6" fill={color} />
+          </svg>
+          <span>{label}</span>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+function ClassTable({ classes }: { classes: Record<AgeKey, ClassEntry> }) {
+  return (
+    <table className="w-full text-sm">
+      <thead>
+        <tr>
+          <th className="text-left pb-2 text-gray-500 font-medium">年齢</th>
+          <th className="text-left pb-2 text-gray-500 font-medium">状態</th>
+          <th className="text-right pb-2 text-gray-500 font-medium">人数</th>
+        </tr>
+      </thead>
+      <tbody>
+        {AGE_KEYS.map((age) => {
+          const entry = classes[age];
+          return (
+            <tr key={age} className="border-t border-gray-100">
+              <td className="py-2">{age}歳</td>
+              <td className="py-2">
+                {entry.type === "available" && (
+                  <span className="text-blue-500 font-medium">空きあり</span>
+                )}
+                {entry.type === "waiting" && (
+                  <span className="text-orange-500 font-medium">待ちあり</span>
+                )}
+                {entry.type === "na" && (
+                  <span className="text-gray-400">対象外</span>
+                )}
+              </td>
+              <td className="py-2 text-right">
+                {entry.type === "available" || entry.type === "waiting"
+                  ? `${entry.count}人`
+                  : "—"}
+              </td>
+            </tr>
+          );
+        })}
+      </tbody>
+    </table>
+  );
+}
+
+function DetailContent({
+  preschool,
+  onClose,
+}: {
+  preschool: Preschool;
+  onClose: () => void;
+}) {
+  return (
+    <>
+      <div className="flex justify-between items-start mb-4">
+        <div>
+          <h2 className="text-base font-bold leading-tight">{preschool.name}</h2>
+          <p className="text-xs text-gray-500 mt-1">{preschool.address}</p>
+        </div>
+        <button
+          type="button"
+          onClick={onClose}
+          aria-label="閉じる"
+          className="ml-2 flex-shrink-0 text-gray-400 hover:text-gray-600"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 20 20"
+            fill="currentColor"
+            className="w-5 h-5"
+          >
+            <path d="M6.28 5.22a.75.75 0 00-1.06 1.06L8.94 10l-3.72 3.72a.75.75 0 101.06 1.06L10 11.06l3.72 3.72a.75.75 0 101.06-1.06L11.06 10l3.72-3.72a.75.75 0 00-1.06-1.06L10 8.94 6.28 5.22z" />
+          </svg>
+        </button>
+      </div>
+      <ClassTable classes={preschool.classes} />
+    </>
+  );
+}
+
+function BottomSheet({
+  preschool,
+  onClose,
+}: {
+  preschool: Preschool;
+  onClose: () => void;
+}) {
+  return (
+    // biome-ignore lint/a11y/useKeyWithClickEvents: backdrop dismiss
+    <div className="md:hidden fixed inset-0 z-30" onClick={onClose}>
+      {/* biome-ignore lint/a11y/useKeyWithClickEvents: stop propagation */}
+      <div
+        className="absolute bottom-0 left-0 right-0 bg-white rounded-t-2xl shadow-2xl px-6 pt-4 pb-10 max-h-[70vh] overflow-y-auto"
+        onClick={(e) => e.stopPropagation()}
+      >
+        <div className="w-10 h-1 bg-gray-300 rounded-full mx-auto mb-4" />
+        <DetailContent preschool={preschool} onClose={onClose} />
+      </div>
+    </div>
+  );
+}
+
+function FloatingCard({
+  preschool,
+  onClose,
+}: {
+  preschool: Preschool;
+  onClose: () => void;
+}) {
+  return (
+    <div className="hidden md:block fixed top-4 right-4 z-20 bg-white rounded-xl shadow-xl p-5 w-72">
+      <DetailContent preschool={preschool} onClose={onClose} />
+    </div>
+  );
+}
+
+// ─── Main ────────────────────────────────────────────────────────────────────
 
 export default function Home() {
-  const [preschools, setPreschools] = useState<Preschool[]>([]);
+  const [searchParams, setSearchParams] = useSearchParams();
+  const [preschoolsData, setPreschoolsData] = useState<PreschoolsData | null>(null);
+  const [selectedPreschool, setSelectedPreschool] = useState<Preschool | null>(null);
+
+  const selectedAge = parseAge(searchParams.get("age"));
 
   useEffect(() => {
     fetch("/preschools.json")
       .then((res) => res.json())
-      .then((data: Preschool[]) => setPreschools(data));
+      .then((data: PreschoolsData) => setPreschoolsData(data));
   }, []);
+
+  const handleAgeSelect = useCallback(
+    (age: AgeKey | null) => {
+      const next = new URLSearchParams(searchParams);
+      if (age === null) {
+        next.delete("age");
+      } else {
+        next.set("age", age);
+      }
+      setSearchParams(next, { replace: true });
+    },
+    [searchParams, setSearchParams],
+  );
+
+  const preschools = preschoolsData?.preschools ?? [];
 
   return (
     <div className="w-screen h-screen">
@@ -42,46 +269,99 @@ export default function Home() {
         initialViewState={{ ...YAMATO_CENTER, zoom: 13 }}
         style={{ width: "100%", height: "100%" }}
         mapStyle="https://tiles.openfreemap.org/styles/liberty"
+        onClick={() => setSelectedPreschool(null)}
       >
-        {preschools.map((school) => (
+        {preschools.map((preschool) => (
           <Marker
-            key={school.id}
-            longitude={school.longitude}
-            latitude={school.latitude}
+            key={preschool.id}
+            longitude={preschool.longitude}
+            latitude={preschool.latitude}
             anchor="bottom"
           >
+            {/* biome-ignore lint/a11y/useKeyWithClickEvents: map pin */}
             <div
-              title={`${school.name}（${school.type}）`}
-              style={{ color: MARKER_COLOR[school.type] }}
-              className="flex flex-col items-center cursor-pointer"
+              onClick={(e) => {
+                e.stopPropagation();
+                setSelectedPreschool(preschool);
+              }}
             >
-              {/* ピンアイコン */}
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                viewBox="0 0 24 24"
-                fill="currentColor"
-                className="w-8 h-8 drop-shadow"
-              >
-                <path
-                  fillRule="evenodd"
-                  d="M11.54 22.351l.07.04.028.016a.76.76 0 00.723 0l.028-.015.071-.041a16.975 16.975 0 001.144-.742 19.58 19.58 0 002.683-2.282c1.944-2.003 3.5-4.697 3.5-8.327a8.25 8.25 0 00-16.5 0c0 3.63 1.556 6.324 3.5 8.327a19.583 19.583 0 002.682 2.282 16.975 16.975 0 001.144.742z"
-                  clipRule="evenodd"
-                />
-              </svg>
+              <PinIcon
+                color={getPinColor(preschool, selectedAge)}
+                label={getPinLabel(preschool, selectedAge)}
+              />
             </div>
           </Marker>
         ))}
       </Map>
 
-      {/* 凡例 */}
-      <div className="absolute bottom-8 left-4 bg-white rounded-lg shadow-md px-4 py-3 text-sm space-y-1.5">
-        {(Object.entries(MARKER_COLOR) as [PreschoolType, string][]).map(([type, color]) => (
-          <div key={type} className="flex items-center gap-2">
-            <span style={{ color }} className="text-lg leading-none">●</span>
-            <span>{type}</span>
-          </div>
-        ))}
+      {/* 年齢フィルター: モバイル（下部固定） */}
+      <div className="md:hidden fixed bottom-0 left-0 right-0 z-20 bg-white border-t border-gray-200 px-4 py-3">
+        <div className="flex gap-2">
+          {AGE_KEYS.map((age) => (
+            <button
+              key={age}
+              type="button"
+              onClick={() => handleAgeSelect(selectedAge === age ? null : age)}
+              className={`flex-1 rounded-lg py-2.5 text-sm font-medium transition-colors ${
+                selectedAge === age
+                  ? "bg-blue-500 text-white"
+                  : "bg-gray-100 text-gray-700"
+              }`}
+            >
+              {age}歳
+            </button>
+          ))}
+        </div>
       </div>
+
+      {/* 年齢フィルター: デスクトップ（左上固定） */}
+      <div className="hidden md:block fixed top-4 left-4 z-20 bg-white rounded-xl shadow-xl p-4">
+        <p className="text-xs text-gray-500 mb-2">年齢で絞り込む</p>
+        <div className="flex gap-1.5">
+          {AGE_KEYS.map((age) => (
+            <button
+              key={age}
+              type="button"
+              onClick={() => handleAgeSelect(selectedAge === age ? null : age)}
+              className={`rounded-lg px-3 py-2 text-sm font-medium transition-colors ${
+                selectedAge === age
+                  ? "bg-blue-500 text-white"
+                  : "bg-gray-100 text-gray-700 hover:bg-gray-200"
+              }`}
+            >
+              {age}歳
+            </button>
+          ))}
+        </div>
+      </div>
+
+      {/* 凡例: フィルター選択時のみ表示 */}
+      {selectedAge && (
+        <>
+          {/* モバイル: 左上 */}
+          <div className="md:hidden fixed top-4 left-4 z-20">
+            <LegendBox />
+          </div>
+          {/* デスクトップ: フィルターの下 */}
+          <div className="hidden md:block fixed top-32 left-4 z-20">
+            <LegendBox />
+          </div>
+        </>
+      )}
+
+      {/* 詳細UI */}
+      {selectedPreschool && (
+        <>
+          <BottomSheet
+            preschool={selectedPreschool}
+            onClose={() => setSelectedPreschool(null)}
+          />
+          <FloatingCard
+            preschool={selectedPreschool}
+            onClose={() => setSelectedPreschool(null)}
+          />
+        </>
+      )}
     </div>
   );
 }
