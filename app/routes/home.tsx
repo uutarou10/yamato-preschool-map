@@ -136,7 +136,7 @@ function parseAges(searchParams: URLSearchParams): AgeKey[] {
 }
 
 function getPinColor(preschool: Preschool, selectedAges: AgeKey[]): string {
-  if (selectedAges.length === 0) return COLOR_NONE;
+  if (selectedAges.length === 0) return COLOR_AVAILABLE;
 
   // 単一選択時は従来通り 空きあり / 待ちあり / 対象クラスなし を区別する
   if (selectedAges.length === 1) {
