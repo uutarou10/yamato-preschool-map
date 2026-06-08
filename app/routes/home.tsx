@@ -39,7 +39,12 @@ type PreschoolsData = {
 
 // ─── Constants & helpers ─────────────────────────────────────────────────────
 
-const YAMATO_CENTER = { longitude: 139.4628, latitude: 35.4589 } as const;
+// 大和市の境界バウンディングボックス（境界 GeoJSON から算出）。
+// 初期表示で市の中心を画面中央に置き、市全体が収まるよう fitBounds に使う。
+const YAMATO_BOUNDS: [[number, number], [number, number]] = [
+  [139.4293338, 35.4229118], // 南西 [経度, 緯度]
+  [139.4806274, 35.520467], // 北東 [経度, 緯度]
+];
 const AGE_KEYS: readonly AgeKey[] = ["0", "1", "2", "3", "4", "5"];
 
 const COLOR_AVAILABLE = "#3b82f6"; // 青系
@@ -310,7 +315,7 @@ export default function Home() {
   return (
     <div className="w-screen h-screen">
       <Map
-        initialViewState={{ ...YAMATO_CENTER, zoom: 13 }}
+        initialViewState={{ bounds: YAMATO_BOUNDS, fitBoundsOptions: { padding: 48 } }}
         style={{ width: "100%", height: "100%" }}
         mapStyle="https://tiles.openfreemap.org/styles/liberty"
         onClick={() => setSelectedPreschool(null)}
