@@ -379,8 +379,10 @@ function DetailContent({ preschool, onClose }: { preschool: Preschool; onClose: 
           </svg>
         </button>
       </div>
-      <ClassTable classes={preschool.classes} />
       <InfoTable preschool={preschool} />
+      <div className="mt-4">
+        <ClassTable classes={preschool.classes} />
+      </div>
     </>
   );
 }
