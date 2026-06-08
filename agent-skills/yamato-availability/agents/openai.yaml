@@ -1,0 +1,4 @@
+interface:
+  display_name: "Yamato Availability"
+  short_description: "Update Yamato preschool availability JSON"
+  default_prompt: "Use $yamato-availability to update public/availability.json from Yamato City sources."
