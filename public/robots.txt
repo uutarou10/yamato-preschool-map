@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# TODO: 公開URLが決まったら YOUR_DOMAIN を更新してください
+Sitemap: https://YOUR_DOMAIN/sitemap.xml

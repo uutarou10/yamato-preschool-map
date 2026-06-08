@@ -5,13 +5,33 @@ import Map, { Layer, Marker, Source } from "react-map-gl/maplibre";
 import { useSearchParams } from "react-router";
 import type { Route } from "./+types/home";
 
+// TODO: 公開URLが決まったらここを更新してください
+const SITE_URL = "https://YOUR_DOMAIN";
+
+const TITLE = "大和市 保育園マップ | 認可保育所の空き・待ち状況を地図で確認";
+const DESCRIPTION =
+  "神奈川県大和市の認可保育所・幼稚園の空き状況・待ち状況を地図上でひと目で確認。年齢別フィルターで絞り込みも可能です。";
+
 export function meta(_: Route.MetaArgs) {
   return [
-    { title: "大和市保育園マップ" },
-    {
-      name: "description",
-      content: "大和市の保育園の空き・待ち状況を地図上でご確認いただけます。",
-    },
+    { title: TITLE },
+    { name: "description", content: DESCRIPTION },
+    { name: "robots", content: "index, follow" },
+    // OGP
+    { property: "og:type", content: "website" },
+    { property: "og:url", content: SITE_URL },
+    { property: "og:site_name", content: "大和市 保育園マップ" },
+    { property: "og:title", content: TITLE },
+    { property: "og:description", content: DESCRIPTION },
+    { property: "og:image", content: `${SITE_URL}/og-image.png` },
+    { property: "og:locale", content: "ja_JP" },
+    // Twitter Card
+    { name: "twitter:card", content: "summary_large_image" },
+    { name: "twitter:title", content: TITLE },
+    { name: "twitter:description", content: DESCRIPTION },
+    { name: "twitter:image", content: `${SITE_URL}/og-image.png` },
+    // Canonical（クエリパラメータによる重複ページ対策）
+    { tagName: "link", rel: "canonical", href: SITE_URL },
   ];
 }
 
