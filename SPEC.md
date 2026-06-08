@@ -107,7 +107,15 @@
         "3": { "type": "available", "count": 1 },
         "4": { "type": "waiting", "count": 3 },
         "5": { "type": "na" }
-      }
+      },
+      "classification": "公立",
+      "capacity": 120,
+      "phone": "046-000-0000",
+      "acceptedAge": "0〜5歳",
+      "hasOutdoorPlayground": true,
+      "parkingSpaces": 5,
+      "nearestStation": "大和駅",
+      "url": "https://example.com"
     }
   ]
 }
@@ -128,6 +136,14 @@ type Preschool = {
   latitude: number;
   longitude: number;
   classes: Record<"0" | "1" | "2" | "3" | "4" | "5", ClassEntry>;
+  classification: "公立" | "私立" | null;
+  capacity: number | null;
+  phone: string | null;
+  acceptedAge: string | null;
+  hasOutdoorPlayground: boolean | null;
+  parkingSpaces: number | null;
+  nearestStation: string | null;
+  url: string | null;
 };
 
 type PreschoolsData = {
@@ -149,6 +165,14 @@ type PreschoolsData = {
 | `preschools[].classes` | `object` | 年齢（0〜5）をキーとしたクラス別データ |
 | `classes[age].type` | `"available" \| "waiting" \| "na"` | 空き・待ち・クラスなしのいずれか |
 | `classes[age].count` | `number` | 人数（`type` が `"available"` または `"waiting"` の場合のみ存在） |
+| `preschools[].classification` | `"公立" \| "私立" \| null` | 施設の設置区分 |
+| `preschools[].capacity` | `number \| null` | 定員（人数） |
+| `preschools[].phone` | `string \| null` | 電話番号 |
+| `preschools[].acceptedAge` | `string \| null` | 受け入れ年齢（例: `"0〜5歳"`） |
+| `preschools[].hasOutdoorPlayground` | `boolean \| null` | 屋外園庭の有無 |
+| `preschools[].parkingSpaces` | `number \| null` | 駐車場台数 |
+| `preschools[].nearestStation` | `string \| null` | 最寄り駅名 |
+| `preschools[].url` | `string \| null` | 施設の公式サイトURL |
 
 ---
 

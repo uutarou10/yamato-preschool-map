@@ -31,6 +31,14 @@ type Preschool = {
   latitude: number;
   longitude: number;
   classes: Record<AgeKey, ClassEntry>;
+  classification: "公立" | "私立" | null;
+  capacity: number | null;
+  phone: string | null;
+  acceptedAge: string | null;
+  hasOutdoorPlayground: boolean | null;
+  parkingSpaces: number | null;
+  nearestStation: string | null;
+  url: string | null;
 };
 
 type PreschoolsData = {
@@ -332,7 +340,67 @@ function DetailContent({ preschool, onClose }: { preschool: Preschool; onClose: 
         </button>
       </div>
       <ClassTable classes={preschool.classes} />
+      <InfoTable preschool={preschool} />
     </>
+  );
+}
+
+function InfoTable({ preschool }: { preschool: Preschool }) {
+  const rows: { label: string; value: string | null }[] = [
+    { label: "区分", value: preschool.classification },
+    { label: "定員", value: preschool.capacity != null ? `${preschool.capacity}人` : null },
+    { label: "電話番号", value: preschool.phone },
+    { label: "受け入れ年齢", value: preschool.acceptedAge },
+    {
+      label: "屋外園庭",
+      value:
+        preschool.hasOutdoorPlayground === true
+          ? "あり"
+          : preschool.hasOutdoorPlayground === false
+            ? "なし"
+            : null,
+    },
+    {
+      label: "駐車場",
+      value: preschool.parkingSpaces != null ? `${preschool.parkingSpaces}台` : null,
+    },
+    { label: "最寄り駅", value: preschool.nearestStation },
+  ];
+
+  const hasAnyValue = rows.some((r) => r.value != null) || preschool.url != null;
+  if (!hasAnyValue) return null;
+
+  return (
+    <div className="mt-4">
+      <table className="w-full text-sm">
+        <tbody>
+          {rows.map(
+            ({ label, value }) =>
+              value != null && (
+                <tr key={label} className="border-t border-gray-100">
+                  <td className="py-2 text-gray-500 w-24">{label}</td>
+                  <td className="py-2">{value}</td>
+                </tr>
+              ),
+          )}
+          {preschool.url != null && (
+            <tr className="border-t border-gray-100">
+              <td className="py-2 text-gray-500 w-24">ウェブサイト</td>
+              <td className="py-2">
+                <a
+                  href={preschool.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-blue-600 underline break-all"
+                >
+                  公式サイト
+                </a>
+              </td>
+            </tr>
+          )}
+        </tbody>
+      </table>
+    </div>
   );
 }
 

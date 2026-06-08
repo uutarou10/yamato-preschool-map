@@ -32,7 +32,15 @@
           "type": "available",
           "count": 1
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 2,
@@ -63,7 +71,15 @@
           "type": "waiting",
           "count": 1
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 3,
@@ -94,7 +110,15 @@
           "type": "available",
           "count": 1
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 4,
@@ -126,7 +150,15 @@
           "type": "available",
           "count": 2
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 5,
@@ -154,7 +186,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 6,
@@ -185,7 +225,15 @@
           "type": "available",
           "count": 3
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 7,
@@ -216,7 +264,15 @@
           "type": "available",
           "count": 13
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 8,
@@ -247,7 +303,15 @@
           "type": "available",
           "count": 4
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 9,
@@ -276,7 +340,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 10,
@@ -306,7 +378,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 11,
@@ -334,7 +414,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 12,
@@ -362,7 +450,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 13,
@@ -394,7 +490,15 @@
           "type": "available",
           "count": 15
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 14,
@@ -425,7 +529,15 @@
           "type": "available",
           "count": 4
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 15,
@@ -454,7 +566,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 16,
@@ -483,7 +603,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 17,
@@ -512,7 +640,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 18,
@@ -542,7 +678,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 19,
@@ -572,7 +716,15 @@
           "type": "available",
           "count": 3
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 20,
@@ -601,7 +753,15 @@
           "type": "available",
           "count": 3
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 21,
@@ -632,7 +792,15 @@
           "type": "available",
           "count": 1
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 22,
@@ -662,7 +830,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 23,
@@ -690,7 +866,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 24,
@@ -717,7 +901,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 25,
@@ -747,7 +939,15 @@
           "type": "available",
           "count": 10
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 26,
@@ -775,7 +975,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 27,
@@ -803,7 +1011,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 28,
@@ -833,7 +1049,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 29,
@@ -865,7 +1089,15 @@
           "type": "available",
           "count": 1
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 30,
@@ -895,7 +1127,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 31,
@@ -926,7 +1166,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 32,
@@ -958,7 +1206,15 @@
           "type": "available",
           "count": 2
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 33,
@@ -985,7 +1241,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 34,
@@ -1014,7 +1278,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 35,
@@ -1044,7 +1316,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 36,
@@ -1075,7 +1355,15 @@
           "type": "available",
           "count": 4
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 37,
@@ -1106,7 +1394,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 38,
@@ -1134,7 +1430,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 39,
@@ -1166,7 +1470,15 @@
           "type": "available",
           "count": 3
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 40,
@@ -1195,7 +1507,15 @@
           "type": "available",
           "count": 1
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 41,
@@ -1223,7 +1543,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 42,
@@ -1251,7 +1579,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 43,
@@ -1280,7 +1616,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 44,
@@ -1309,7 +1653,15 @@
           "type": "available",
           "count": 1
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 45,
@@ -1341,7 +1693,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 46,
@@ -1374,7 +1734,15 @@
           "type": "waiting",
           "count": 1
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 47,
@@ -1406,7 +1774,15 @@
           "type": "waiting",
           "count": 2
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 48,
@@ -1439,7 +1815,15 @@
           "type": "waiting",
           "count": 1
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 49,
@@ -1469,7 +1853,15 @@
           "type": "available",
           "count": 3
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 50,
@@ -1498,7 +1890,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 51,
@@ -1530,7 +1930,15 @@
           "type": "available",
           "count": 1
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 52,
@@ -1561,7 +1969,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 53,
@@ -1592,7 +2008,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 54,
@@ -1625,7 +2049,15 @@
           "type": "waiting",
           "count": 1
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 55,
@@ -1653,7 +2085,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 56,
@@ -1682,7 +2122,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 57,
@@ -1711,7 +2159,15 @@
           "type": "available",
           "count": 3
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 58,
@@ -1741,7 +2197,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 59,
@@ -1772,7 +2236,15 @@
           "type": "available",
           "count": 1
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 60,
@@ -1805,7 +2277,15 @@
           "type": "available",
           "count": 4
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 61,
@@ -1837,7 +2317,15 @@
           "type": "available",
           "count": 1
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 62,
@@ -1868,7 +2356,15 @@
           "type": "waiting",
           "count": 1
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 63,
@@ -1900,7 +2396,15 @@
           "type": "available",
           "count": 1
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 64,
@@ -1931,7 +2435,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 65,
@@ -1958,7 +2470,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 66,
@@ -1991,7 +2511,15 @@
           "type": "waiting",
           "count": 1
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 67,
@@ -2021,7 +2549,15 @@
           "type": "available",
           "count": 1
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 68,
@@ -2053,7 +2589,15 @@
           "type": "available",
           "count": 5
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 69,
@@ -2086,7 +2630,15 @@
           "type": "waiting",
           "count": 5
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 70,
@@ -2116,7 +2668,15 @@
           "type": "waiting",
           "count": 3
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 71,
@@ -2146,7 +2706,15 @@
           "type": "waiting",
           "count": 8
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 72,
@@ -2176,7 +2744,15 @@
           "type": "waiting",
           "count": 1
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 73,
@@ -2205,7 +2781,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 74,
@@ -2234,7 +2818,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 75,
@@ -2262,7 +2854,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 76,
@@ -2290,7 +2890,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 77,
@@ -2317,7 +2925,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 78,
@@ -2345,7 +2961,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 79,
@@ -2373,7 +2997,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 80,
@@ -2401,7 +3033,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 81,
@@ -2429,7 +3069,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 82,
@@ -2458,7 +3106,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 83,
@@ -2486,7 +3142,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 84,
@@ -2514,7 +3178,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 85,
@@ -2543,7 +3215,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 86,
@@ -2570,7 +3250,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 87,
@@ -2597,7 +3285,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 88,
@@ -2624,7 +3320,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 89,
@@ -2651,7 +3355,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 90,
@@ -2678,7 +3390,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 91,
@@ -2706,7 +3426,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 92,
@@ -2735,7 +3463,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 93,
@@ -2763,7 +3499,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 94,
@@ -2793,7 +3537,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 95,
@@ -2821,7 +3573,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 96,
@@ -2851,7 +3611,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 97,
@@ -2879,7 +3647,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 98,
@@ -2908,7 +3684,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     },
     {
       "id": 99,
@@ -2937,7 +3721,15 @@
         "5": {
           "type": "na"
         }
-      }
+      },
+      "classification": null,
+      "capacity": null,
+      "phone": null,
+      "acceptedAge": null,
+      "hasOutdoorPlayground": null,
+      "parkingSpaces": null,
+      "nearestStation": null,
+      "url": null
     }
   ]
 }
