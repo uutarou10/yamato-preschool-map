@@ -38,24 +38,41 @@ type PreschoolsData = {
 const YAMATO_CENTER = { longitude: 139.4628, latitude: 35.4589 } as const;
 const AGE_KEYS: readonly AgeKey[] = ["0", "1", "2", "3", "4", "5"];
 
-function parseAge(value: string | null): AgeKey | null {
-  if (value !== null && (AGE_KEYS as readonly string[]).includes(value)) {
-    return value as AgeKey;
+const COLOR_AVAILABLE = "#3b82f6"; // 青系
+const COLOR_WAITING = "#f97316"; // オレンジ系
+const COLOR_PARTIAL = "#eab308"; // 黄色系
+const COLOR_NONE = "#9ca3af"; // グレー系
+
+// URLクエリの `?age=0&age=1` を AGE_KEYS 順に正規化して取得する
+function parseAges(searchParams: URLSearchParams): AgeKey[] {
+  const selected = new Set(searchParams.getAll("age"));
+  return AGE_KEYS.filter((age) => selected.has(age));
+}
+
+function getPinColor(preschool: Preschool, selectedAges: AgeKey[]): string {
+  if (selectedAges.length === 0) return COLOR_NONE;
+
+  // 単一選択時は従来通り 空きあり / 待ちあり / 対象クラスなし を区別する
+  if (selectedAges.length === 1) {
+    const entry = preschool.classes[selectedAges[0]];
+    if (entry.type === "available") return COLOR_AVAILABLE;
+    if (entry.type === "waiting") return COLOR_WAITING;
+    return COLOR_NONE;
   }
-  return null;
+
+  // 複数選択時は「空きあり」の数で判定（待ち・対象クラスなしは空きなし扱い）
+  const availableCount = selectedAges.filter(
+    (age) => preschool.classes[age].type === "available",
+  ).length;
+  if (availableCount === selectedAges.length) return COLOR_AVAILABLE;
+  if (availableCount > 0) return COLOR_PARTIAL;
+  return COLOR_NONE;
 }
 
-function getPinColor(preschool: Preschool, selectedAge: AgeKey | null): string {
-  if (!selectedAge) return "#9ca3af";
-  const entry = preschool.classes[selectedAge];
-  if (entry.type === "available") return "#3b82f6";
-  if (entry.type === "waiting") return "#f97316";
-  return "#9ca3af";
-}
-
-function getPinLabel(preschool: Preschool, selectedAge: AgeKey | null): string | null {
-  if (!selectedAge) return null;
-  const entry = preschool.classes[selectedAge];
+function getPinLabel(preschool: Preschool, selectedAges: AgeKey[]): string | null {
+  // 数字は単一選択時のみ表示（複数選択時は色のみ）
+  if (selectedAges.length !== 1) return null;
+  const entry = preschool.classes[selectedAges[0]];
   if (entry.type === "available" || entry.type === "waiting") {
     return String(entry.count);
   }
@@ -101,21 +118,33 @@ function PinIcon({ color, label }: { color: string; label: string | null }) {
   );
 }
 
-const LEGEND_ITEMS = [
-  { color: "#3b82f6", label: "空きあり" },
-  { color: "#f97316", label: "待ちあり" },
-  { color: "#9ca3af", label: "対象クラスなし" },
+const SINGLE_LEGEND_ITEMS = [
+  { color: COLOR_AVAILABLE, label: "空きあり" },
+  { color: COLOR_WAITING, label: "待ちあり" },
+  { color: COLOR_NONE, label: "対象クラスなし" },
 ] as const;
 
-function LegendBox() {
+const MULTI_LEGEND_ITEMS = [
+  { color: COLOR_AVAILABLE, label: "選択したすべての年齢に空きあり" },
+  { color: COLOR_PARTIAL, label: "選択したいずれかの年齢に空きあり" },
+  { color: COLOR_NONE, label: "選択した全ての年齢に空きなし" },
+] as const;
+
+function LegendBox({
+  items,
+}: {
+  items: readonly { color: string; label: string; count: number }[];
+}) {
   return (
     <div className="bg-white rounded-xl shadow-xl px-4 py-3 text-sm space-y-1.5">
-      {LEGEND_ITEMS.map(({ color, label }) => (
+      {items.map(({ color, label, count }) => (
         <div key={label} className="flex items-center gap-2">
           <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true">
             <circle cx="6" cy="6" r="6" fill={color} />
           </svg>
-          <span>{label}</span>
+          <span>
+            {label}（{count}）
+          </span>
         </div>
       ))}
     </div>
@@ -240,7 +269,7 @@ export default function Home() {
   const [preschoolsData, setPreschoolsData] = useState<PreschoolsData | null>(null);
   const [selectedPreschool, setSelectedPreschool] = useState<Preschool | null>(null);
 
-  const selectedAge = parseAge(searchParams.get("age"));
+  const selectedAges = parseAges(searchParams);
 
   useEffect(() => {
     fetch("/preschools.json")
@@ -248,13 +277,18 @@ export default function Home() {
       .then((data: PreschoolsData) => setPreschoolsData(data));
   }, []);
 
-  const handleAgeSelect = useCallback(
-    (age: AgeKey | null) => {
-      const next = new URLSearchParams(searchParams);
-      if (age === null) {
-        next.delete("age");
+  const handleAgeToggle = useCallback(
+    (age: AgeKey) => {
+      const selected = new Set(searchParams.getAll("age"));
+      if (selected.has(age)) {
+        selected.delete(age);
       } else {
-        next.set("age", age);
+        selected.add(age);
+      }
+      const next = new URLSearchParams(searchParams);
+      next.delete("age");
+      for (const a of AGE_KEYS) {
+        if (selected.has(a)) next.append("age", a);
       }
       setSearchParams(next, { replace: true });
     },
@@ -286,8 +320,8 @@ export default function Home() {
               }}
             >
               <PinIcon
-                color={getPinColor(preschool, selectedAge)}
-                label={getPinLabel(preschool, selectedAge)}
+                color={getPinColor(preschool, selectedAges)}
+                label={getPinLabel(preschool, selectedAges)}
               />
             </div>
           </Marker>
@@ -301,9 +335,10 @@ export default function Home() {
             <button
               key={age}
               type="button"
-              onClick={() => handleAgeSelect(selectedAge === age ? null : age)}
+              aria-pressed={selectedAges.includes(age)}
+              onClick={() => handleAgeToggle(age)}
               className={`flex-1 rounded-lg py-2.5 text-sm font-medium transition-colors ${
-                selectedAge === age
+                selectedAges.includes(age)
                   ? "bg-blue-500 text-white"
                   : "bg-gray-100 text-gray-700"
               }`}
@@ -316,15 +351,16 @@ export default function Home() {
 
       {/* 年齢フィルター: デスクトップ（左上固定） */}
       <div className="hidden md:block fixed top-4 left-4 z-20 bg-white rounded-xl shadow-xl p-4">
-        <p className="text-xs text-gray-500 mb-2">年齢で絞り込む</p>
+        <p className="text-xs text-gray-500 mb-2">年齢で絞り込む（複数選択可）</p>
         <div className="flex gap-1.5">
           {AGE_KEYS.map((age) => (
             <button
               key={age}
               type="button"
-              onClick={() => handleAgeSelect(selectedAge === age ? null : age)}
+              aria-pressed={selectedAges.includes(age)}
+              onClick={() => handleAgeToggle(age)}
               className={`rounded-lg px-3 py-2 text-sm font-medium transition-colors ${
-                selectedAge === age
+                selectedAges.includes(age)
                   ? "bg-blue-500 text-white"
                   : "bg-gray-100 text-gray-700 hover:bg-gray-200"
               }`}
@@ -335,19 +371,36 @@ export default function Home() {
         </div>
       </div>
 
-      {/* 凡例: フィルター選択時のみ表示 */}
-      {selectedAge && (
-        <>
-          {/* モバイル: 左上 */}
-          <div className="md:hidden fixed top-4 left-4 z-20">
-            <LegendBox />
-          </div>
-          {/* デスクトップ: フィルターの下 */}
-          <div className="hidden md:block fixed top-32 left-4 z-20">
-            <LegendBox />
-          </div>
-        </>
-      )}
+      {/* 凡例: フィルター選択時のみ表示。選択数で内容を切り替える */}
+      {selectedAges.length > 0 &&
+        (() => {
+          const baseItems =
+            selectedAges.length === 1
+              ? SINGLE_LEGEND_ITEMS
+              : MULTI_LEGEND_ITEMS;
+          // ピンの色ごとに該当件数を集計し、凡例の各項目に紐付ける
+          const colorCounts: Record<string, number> = {};
+          for (const preschool of preschools) {
+            const color = getPinColor(preschool, selectedAges);
+            colorCounts[color] = (colorCounts[color] ?? 0) + 1;
+          }
+          const legendItems = baseItems.map((item) => ({
+            ...item,
+            count: colorCounts[item.color] ?? 0,
+          }));
+          return (
+            <>
+              {/* モバイル: 左上 */}
+              <div className="md:hidden fixed top-4 left-4 z-20">
+                <LegendBox items={legendItems} />
+              </div>
+              {/* デスクトップ: フィルターの下 */}
+              <div className="hidden md:block fixed top-32 left-4 z-20">
+                <LegendBox items={legendItems} />
+              </div>
+            </>
+          );
+        })()}
 
       {/* 詳細UI */}
       {selectedPreschool && (
