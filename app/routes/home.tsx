@@ -1,12 +1,16 @@
-import { useCallback, useEffect, useState } from "react";
-import Map, { Marker } from "react-map-gl/maplibre";
+import type { Feature, Polygon } from "geojson";
+import { useCallback, useEffect, useMemo, useState } from "react";
+import Map, { Layer, Marker, Source } from "react-map-gl/maplibre";
 import { useSearchParams } from "react-router";
 import type { Route } from "./+types/home";
 
 export function meta(_: Route.MetaArgs) {
   return [
     { title: "大和市保育園マップ" },
-    { name: "description", content: "大和市の保育園の空き・待ち状況を地図上でご確認いただけます。" },
+    {
+      name: "description",
+      content: "大和市の保育園の空き・待ち状況を地図上でご確認いただけます。",
+    },
   ];
 }
 
@@ -42,6 +46,28 @@ const COLOR_AVAILABLE = "#3b82f6"; // 青系
 const COLOR_WAITING = "#f97316"; // オレンジ系
 const COLOR_PARTIAL = "#eab308"; // 黄色系
 const COLOR_NONE = "#9ca3af"; // グレー系
+
+// 市の外側を覆うマスクの色（薄いグレー）
+const COLOR_MASK = "#6b7280";
+
+// 大和市の外周リングを「穴」として、世界全体を覆うポリゴンを生成する。
+// 外側リング（世界矩形）− 内側リング（大和市）= 市の外側だけが塗られる。
+function buildMask(boundary: Feature<Polygon>): Feature<Polygon> {
+  const outer: [number, number][] = [
+    [-180, -85],
+    [180, -85],
+    [180, 85],
+    [-180, 85],
+    [-180, -85],
+  ];
+  // 大和市の外周リング（GeoJSON Polygon の最初のリング）を穴として使う
+  const hole = boundary.geometry.coordinates[0];
+  return {
+    type: "Feature",
+    properties: {},
+    geometry: { type: "Polygon", coordinates: [outer, hole] },
+  };
+}
 
 // URLクエリの `?age=0&age=1` を AGE_KEYS 順に正規化して取得する
 function parseAges(searchParams: URLSearchParams): AgeKey[] {
@@ -174,14 +200,10 @@ function ClassTable({ classes }: { classes: Record<AgeKey, ClassEntry> }) {
                 {entry.type === "waiting" && (
                   <span className="text-orange-500 font-medium">待ちあり</span>
                 )}
-                {entry.type === "na" && (
-                  <span className="text-gray-400">対象外</span>
-                )}
+                {entry.type === "na" && <span className="text-gray-400">対象外</span>}
               </td>
               <td className="py-2 text-right">
-                {entry.type === "available" || entry.type === "waiting"
-                  ? `${entry.count}人`
-                  : "—"}
+                {entry.type === "available" || entry.type === "waiting" ? `${entry.count}人` : "—"}
               </td>
             </tr>
           );
@@ -191,13 +213,7 @@ function ClassTable({ classes }: { classes: Record<AgeKey, ClassEntry> }) {
   );
 }
 
-function DetailContent({
-  preschool,
-  onClose,
-}: {
-  preschool: Preschool;
-  onClose: () => void;
-}) {
+function DetailContent({ preschool, onClose }: { preschool: Preschool; onClose: () => void }) {
   return (
     <>
       <div className="flex justify-between items-start mb-4">
@@ -226,13 +242,7 @@ function DetailContent({
   );
 }
 
-function BottomSheet({
-  preschool,
-  onClose,
-}: {
-  preschool: Preschool;
-  onClose: () => void;
-}) {
+function BottomSheet({ preschool, onClose }: { preschool: Preschool; onClose: () => void }) {
   return (
     // biome-ignore lint/a11y/useKeyWithClickEvents: backdrop dismiss
     <div className="md:hidden fixed inset-0 z-30" onClick={onClose}>
@@ -248,13 +258,7 @@ function BottomSheet({
   );
 }
 
-function FloatingCard({
-  preschool,
-  onClose,
-}: {
-  preschool: Preschool;
-  onClose: () => void;
-}) {
+function FloatingCard({ preschool, onClose }: { preschool: Preschool; onClose: () => void }) {
   return (
     <div className="hidden md:block fixed top-4 right-4 z-20 bg-white rounded-xl shadow-xl p-5 w-72">
       <DetailContent preschool={preschool} onClose={onClose} />
@@ -267,6 +271,7 @@ function FloatingCard({
 export default function Home() {
   const [searchParams, setSearchParams] = useSearchParams();
   const [preschoolsData, setPreschoolsData] = useState<PreschoolsData | null>(null);
+  const [boundary, setBoundary] = useState<Feature<Polygon> | null>(null);
   const [selectedPreschool, setSelectedPreschool] = useState<Preschool | null>(null);
 
   const selectedAges = parseAges(searchParams);
@@ -275,7 +280,12 @@ export default function Home() {
     fetch("/preschools.json")
       .then((res) => res.json())
       .then((data: PreschoolsData) => setPreschoolsData(data));
+    fetch("/yamato-boundary.json")
+      .then((res) => res.json())
+      .then((data: Feature<Polygon>) => setBoundary(data));
   }, []);
+
+  const mask = useMemo(() => (boundary ? buildMask(boundary) : null), [boundary]);
 
   const handleAgeToggle = useCallback(
     (age: AgeKey) => {
@@ -305,6 +315,16 @@ export default function Home() {
         mapStyle="https://tiles.openfreemap.org/styles/liberty"
         onClick={() => setSelectedPreschool(null)}
       >
+        {/* 市の外側を薄いグレーで覆うマスク */}
+        {mask && (
+          <Source id="yamato-mask" type="geojson" data={mask}>
+            <Layer
+              id="yamato-mask-fill"
+              type="fill"
+              paint={{ "fill-color": COLOR_MASK, "fill-opacity": 0.35 }}
+            />
+          </Source>
+        )}
         {preschools.map((preschool) => (
           <Marker
             key={preschool.id}
@@ -338,9 +358,7 @@ export default function Home() {
               aria-pressed={selectedAges.includes(age)}
               onClick={() => handleAgeToggle(age)}
               className={`flex-1 rounded-lg py-2.5 text-sm font-medium transition-colors ${
-                selectedAges.includes(age)
-                  ? "bg-blue-500 text-white"
-                  : "bg-gray-100 text-gray-700"
+                selectedAges.includes(age) ? "bg-blue-500 text-white" : "bg-gray-100 text-gray-700"
               }`}
             >
               {age}歳
@@ -374,10 +392,7 @@ export default function Home() {
       {/* 凡例: フィルター選択時のみ表示。選択数で内容を切り替える */}
       {selectedAges.length > 0 &&
         (() => {
-          const baseItems =
-            selectedAges.length === 1
-              ? SINGLE_LEGEND_ITEMS
-              : MULTI_LEGEND_ITEMS;
+          const baseItems = selectedAges.length === 1 ? SINGLE_LEGEND_ITEMS : MULTI_LEGEND_ITEMS;
           // ピンの色ごとに該当件数を集計し、凡例の各項目に紐付ける
           const colorCounts: Record<string, number> = {};
           for (const preschool of preschools) {
@@ -405,14 +420,8 @@ export default function Home() {
       {/* 詳細UI */}
       {selectedPreschool && (
         <>
-          <BottomSheet
-            preschool={selectedPreschool}
-            onClose={() => setSelectedPreschool(null)}
-          />
-          <FloatingCard
-            preschool={selectedPreschool}
-            onClose={() => setSelectedPreschool(null)}
-          />
+          <BottomSheet preschool={selectedPreschool} onClose={() => setSelectedPreschool(null)} />
+          <FloatingCard preschool={selectedPreschool} onClose={() => setSelectedPreschool(null)} />
         </>
       )}
     </div>
