@@ -82,17 +82,23 @@
 
 ### 更新頻度
 
-月次（JSONファイルを手動で差し替え）
+データは更新頻度の異なる2つに分割して管理する。
 
-### ファイル
+| ファイル | 内容 | 更新頻度 |
+|----------|------|----------|
+| `public/preschools.json` | 園マスター（施設の静的情報） | 開園・閉園・属性変更時のみ（稀） |
+| `public/availability.json` | 空き状況（クラス別の空き・待ち） | 月次（市の提供ファイルからまるごと再生成して差し替え） |
 
-`public/preschools.json` に1ファイルとして格納する。
+両ファイルは `id` を結合キーとして紐付ける。月次の更新作業では `availability.json` を全置換するだけでよく、マスターには触れない。新規開園・閉園・属性変更があったときのみマスターを更新する（緯度経度の取得が必要になるのもこのときだけ）。
 
-### JSONスキーマ
+### ファイル1: 園マスター `public/preschools.json`
+
+施設の静的情報。空き状況は含まない。
+
+#### JSONスキーマ
 
 ```json
 {
-  "lastUpdated": "2026-06",
   "preschools": [
     {
       "id": 1,
@@ -100,14 +106,6 @@
       "address": "神奈川県大和市深見3-1-1",
       "latitude": 35.4612,
       "longitude": 139.4601,
-      "classes": {
-        "0": { "type": "available", "count": 2 },
-        "1": { "type": "waiting", "count": 5 },
-        "2": { "type": "na" },
-        "3": { "type": "available", "count": 1 },
-        "4": { "type": "waiting", "count": 3 },
-        "5": { "type": "na" }
-      },
       "classification": "公立",
       "capacity": 120,
       "phone": "046-000-0000",
@@ -121,6 +119,58 @@
 }
 ```
 
+#### フィールド定義
+
+| フィールド | 型 | 説明 |
+|-----------|-----|------|
+| `preschools[].id` | `number` | 施設の一意識別子。`availability.json` との結合キー |
+| `preschools[].name` | `string` | 施設名 |
+| `preschools[].address` | `string` | 住所（文字列）。例: `"神奈川県大和市深見3-1-1"` |
+| `preschools[].latitude` | `number` | 緯度 |
+| `preschools[].longitude` | `number` | 経度 |
+| `preschools[].classification` | `"公立" \| "私立" \| null` | 施設の設置区分 |
+| `preschools[].capacity` | `number \| null` | 定員（人数） |
+| `preschools[].phone` | `string \| null` | 電話番号 |
+| `preschools[].acceptedAge` | `string \| null` | 受け入れ年齢（例: `"0〜5歳"`） |
+| `preschools[].hasOutdoorPlayground` | `boolean \| null` | 屋外園庭の有無 |
+| `preschools[].parkingSpaces` | `number \| null` | 駐車場台数 |
+| `preschools[].nearestStation` | `string \| null` | 最寄り駅名 |
+| `preschools[].url` | `string \| null` | 施設の公式サイトURL |
+
+### ファイル2: 空き状況 `public/availability.json`
+
+月次で差し替える空き・待ち状況。園 `id` をキーにしたオブジェクトで保持する。
+
+#### JSONスキーマ
+
+```json
+{
+  "lastUpdated": "2026-06",
+  "availability": {
+    "1": {
+      "0": { "type": "available", "count": 2 },
+      "1": { "type": "waiting", "count": 5 },
+      "2": { "type": "na" },
+      "3": { "type": "available", "count": 1 },
+      "4": { "type": "waiting", "count": 3 },
+      "5": { "type": "na" }
+    }
+  }
+}
+```
+
+#### フィールド定義
+
+| フィールド | 型 | 説明 |
+|-----------|-----|------|
+| `lastUpdated` | `string` | データの基準年月（`YYYY-MM` 形式） |
+| `availability` | `object` | 園 `id`（文字列）をキーとした空き状況のマップ |
+| `availability[id]` | `object` | 年齢（0〜5）をキーとしたクラス別データ |
+| `availability[id][age].type` | `"available" \| "waiting" \| "na"` | 空き・待ち・クラスなしのいずれか |
+| `availability[id][age].count` | `number` | 人数（`type` が `"available"` または `"waiting"` の場合のみ存在） |
+
+マスターに存在するが `availability` に該当 `id` が無い園は、全クラス対象外（`na`）として扱う。
+
 ### TypeScript 型定義
 
 ```typescript
@@ -129,13 +179,16 @@ type ClassEntry =
   | { type: "waiting"; count: number }
   | { type: "na" };
 
-type Preschool = {
+type AgeKey = "0" | "1" | "2" | "3" | "4" | "5";
+type Classes = Record<AgeKey, ClassEntry>;
+
+// 園マスター（preschools.json）
+type PreschoolInfo = {
   id: number;
   name: string;
   address: string;
   latitude: number;
   longitude: number;
-  classes: Record<"0" | "1" | "2" | "3" | "4" | "5", ClassEntry>;
   classification: "公立" | "私立" | null;
   capacity: number | null;
   phone: string | null;
@@ -146,33 +199,19 @@ type Preschool = {
   url: string | null;
 };
 
-type PreschoolsData = {
-  lastUpdated: string; // "YYYY-MM" 形式
-  preschools: Preschool[];
+type PreschoolsMaster = {
+  preschools: PreschoolInfo[];
 };
+
+// 空き状況（availability.json）
+type AvailabilityData = {
+  lastUpdated: string; // "YYYY-MM" 形式
+  availability: Record<string, Classes>; // key = 園 id
+};
+
+// マスターと空き状況を id で結合してアプリ内で扱う形
+type Preschool = PreschoolInfo & { classes: Classes };
 ```
-
-### フィールド定義
-
-| フィールド | 型 | 説明 |
-|-----------|-----|------|
-| `lastUpdated` | `string` | データの基準年月（`YYYY-MM` 形式） |
-| `preschools[].id` | `number` | 施設の一意識別子 |
-| `preschools[].name` | `string` | 施設名 |
-| `preschools[].address` | `string` | 住所（文字列）。例: `"神奈川県大和市深見3-1-1"` |
-| `preschools[].latitude` | `number` | 緯度 |
-| `preschools[].longitude` | `number` | 経度 |
-| `preschools[].classes` | `object` | 年齢（0〜5）をキーとしたクラス別データ |
-| `classes[age].type` | `"available" \| "waiting" \| "na"` | 空き・待ち・クラスなしのいずれか |
-| `classes[age].count` | `number` | 人数（`type` が `"available"` または `"waiting"` の場合のみ存在） |
-| `preschools[].classification` | `"公立" \| "私立" \| null` | 施設の設置区分 |
-| `preschools[].capacity` | `number \| null` | 定員（人数） |
-| `preschools[].phone` | `string \| null` | 電話番号 |
-| `preschools[].acceptedAge` | `string \| null` | 受け入れ年齢（例: `"0〜5歳"`） |
-| `preschools[].hasOutdoorPlayground` | `boolean \| null` | 屋外園庭の有無 |
-| `preschools[].parkingSpaces` | `number \| null` | 駐車場台数 |
-| `preschools[].nearestStation` | `string \| null` | 最寄り駅名 |
-| `preschools[].url` | `string \| null` | 施設の公式サイトURL |
 
 ---
 

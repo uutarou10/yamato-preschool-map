@@ -24,13 +24,15 @@ type ClassEntry =
 
 type AgeKey = "0" | "1" | "2" | "3" | "4" | "5";
 
-type Preschool = {
+type Classes = Record<AgeKey, ClassEntry>;
+
+// 園マスター（滅多に変わらない静的情報）。public/preschools.json に対応。
+type PreschoolInfo = {
   id: number;
   name: string;
   address: string;
   latitude: number;
   longitude: number;
-  classes: Record<AgeKey, ClassEntry>;
   classification: "公立" | "私立" | null;
   capacity: number | null;
   phone: string | null;
@@ -41,10 +43,18 @@ type Preschool = {
   url: string | null;
 };
 
-type PreschoolsData = {
-  lastUpdated: string;
-  preschools: Preschool[];
+type PreschoolsMaster = {
+  preschools: PreschoolInfo[];
 };
+
+// 月次で差し替える空き状況。public/availability.json に対応。
+type AvailabilityData = {
+  lastUpdated: string;
+  availability: Record<string, Classes>; // key = 園 id
+};
+
+// マスターと空き状況を結合してアプリ内で扱う形
+type Preschool = PreschoolInfo & { classes: Classes };
 
 // ─── Constants & helpers ─────────────────────────────────────────────────────
 
@@ -55,6 +65,16 @@ const YAMATO_BOUNDS: [[number, number], [number, number]] = [
   [139.4806274, 35.520467], // 北東 [経度, 緯度]
 ];
 const AGE_KEYS: readonly AgeKey[] = ["0", "1", "2", "3", "4", "5"];
+
+// 空き状況データに該当 id が無い場合のフォールバック（全クラス対象外）
+const ALL_NA: Classes = {
+  "0": { type: "na" },
+  "1": { type: "na" },
+  "2": { type: "na" },
+  "3": { type: "na" },
+  "4": { type: "na" },
+  "5": { type: "na" },
+};
 
 const COLOR_AVAILABLE = "#3b82f6"; // 青系
 const COLOR_WAITING = "#f97316"; // オレンジ系
@@ -432,7 +452,8 @@ function FloatingCard({ preschool, onClose }: { preschool: Preschool; onClose: (
 
 export default function Home() {
   const [searchParams, setSearchParams] = useSearchParams();
-  const [preschoolsData, setPreschoolsData] = useState<PreschoolsData | null>(null);
+  const [master, setMaster] = useState<PreschoolsMaster | null>(null);
+  const [availabilityData, setAvailabilityData] = useState<AvailabilityData | null>(null);
   const [boundary, setBoundary] = useState<Feature<Polygon> | null>(null);
   const [selectedPreschool, setSelectedPreschool] = useState<Preschool | null>(null);
   const infoDialogRef = useRef<HTMLDialogElement>(null);
@@ -442,7 +463,10 @@ export default function Home() {
   useEffect(() => {
     fetch("/preschools.json")
       .then((res) => res.json())
-      .then((data: PreschoolsData) => setPreschoolsData(data));
+      .then((data: PreschoolsMaster) => setMaster(data));
+    fetch("/availability.json")
+      .then((res) => res.json())
+      .then((data: AvailabilityData) => setAvailabilityData(data));
     fetch("/yamato-boundary.json")
       .then((res) => res.json())
       .then((data: Feature<Polygon>) => setBoundary(data));
@@ -468,7 +492,15 @@ export default function Home() {
     [searchParams, setSearchParams],
   );
 
-  const preschools = preschoolsData?.preschools ?? [];
+  // マスターと空き状況を id で結合する。空き状況が未取得・欠損の園は全クラス対象外扱い。
+  const preschools = useMemo<Preschool[]>(() => {
+    if (!master) return [];
+    const availability = availabilityData?.availability ?? {};
+    return master.preschools.map((p) => ({
+      ...p,
+      classes: availability[String(p.id)] ?? ALL_NA,
+    }));
+  }, [master, availabilityData]);
 
   return (
     <div className="flex flex-col w-screen h-screen">
@@ -478,9 +510,9 @@ export default function Home() {
             <Baby size={18} className="text-cyan-600" />
             大和市 保育園マップ
           </h1>
-          {preschoolsData && (
+          {availabilityData && (
             <span className="text-xs text-gray-400">
-              最終更新: {formatLastUpdated(preschoolsData.lastUpdated)}
+              最終更新: {formatLastUpdated(availabilityData.lastUpdated)}
             </span>
           )}
         </div>

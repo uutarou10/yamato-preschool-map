@@ -1,0 +1,2250 @@
+{
+  "lastUpdated": "2026-06-08",
+  "availability": {
+    "1": {
+      "0": {
+        "type": "waiting",
+        "count": 1
+      },
+      "1": {
+        "type": "waiting",
+        "count": 1
+      },
+      "2": {
+        "type": "available",
+        "count": 2
+      },
+      "3": {
+        "type": "available",
+        "count": 4
+      },
+      "4": {
+        "type": "available",
+        "count": 1
+      },
+      "5": {
+        "type": "available",
+        "count": 1
+      }
+    },
+    "2": {
+      "0": {
+        "type": "waiting",
+        "count": 2
+      },
+      "1": {
+        "type": "waiting",
+        "count": 3
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "available",
+        "count": 1
+      },
+      "5": {
+        "type": "waiting",
+        "count": 1
+      }
+    },
+    "3": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "waiting",
+        "count": 4
+      },
+      "2": {
+        "type": "waiting",
+        "count": 1
+      },
+      "3": {
+        "type": "waiting",
+        "count": 1
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "available",
+        "count": 1
+      }
+    },
+    "4": {
+      "0": {
+        "type": "waiting",
+        "count": 1
+      },
+      "1": {
+        "type": "waiting",
+        "count": 5
+      },
+      "2": {
+        "type": "waiting",
+        "count": 3
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "available",
+        "count": 1
+      },
+      "5": {
+        "type": "available",
+        "count": 2
+      }
+    },
+    "5": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "na"
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "available",
+        "count": 2
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "6": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "na"
+      },
+      "2": {
+        "type": "available",
+        "count": 1
+      },
+      "3": {
+        "type": "available",
+        "count": 2
+      },
+      "4": {
+        "type": "available",
+        "count": 1
+      },
+      "5": {
+        "type": "available",
+        "count": 3
+      }
+    },
+    "7": {
+      "0": {
+        "type": "available",
+        "count": 1
+      },
+      "1": {
+        "type": "na"
+      },
+      "2": {
+        "type": "available",
+        "count": 2
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "available",
+        "count": 2
+      },
+      "5": {
+        "type": "available",
+        "count": 13
+      }
+    },
+    "8": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "waiting",
+        "count": 1
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "available",
+        "count": 6
+      },
+      "4": {
+        "type": "available",
+        "count": 3
+      },
+      "5": {
+        "type": "available",
+        "count": 4
+      }
+    },
+    "9": {
+      "0": {
+        "type": "available",
+        "count": 2
+      },
+      "1": {
+        "type": "na"
+      },
+      "2": {
+        "type": "available",
+        "count": 1
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "10": {
+      "0": {
+        "type": "waiting",
+        "count": 3
+      },
+      "1": {
+        "type": "waiting",
+        "count": 2
+      },
+      "2": {
+        "type": "waiting",
+        "count": 1
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "11": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "na"
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "available",
+        "count": 3
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "12": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "na"
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "available",
+        "count": 1
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "13": {
+      "0": {
+        "type": "available",
+        "count": 1
+      },
+      "1": {
+        "type": "waiting",
+        "count": 1
+      },
+      "2": {
+        "type": "available",
+        "count": 1
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "available",
+        "count": 3
+      },
+      "5": {
+        "type": "available",
+        "count": 15
+      }
+    },
+    "14": {
+      "0": {
+        "type": "waiting",
+        "count": 2
+      },
+      "1": {
+        "type": "waiting",
+        "count": 4
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "available",
+        "count": 1
+      },
+      "5": {
+        "type": "available",
+        "count": 4
+      }
+    },
+    "15": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "na"
+      },
+      "2": {
+        "type": "available",
+        "count": 3
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "waiting",
+        "count": 1
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "16": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "na"
+      },
+      "2": {
+        "type": "available",
+        "count": 2
+      },
+      "3": {
+        "type": "available",
+        "count": 2
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "17": {
+      "0": {
+        "type": "available",
+        "count": 4
+      },
+      "1": {
+        "type": "waiting",
+        "count": 2
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "18": {
+      "0": {
+        "type": "waiting",
+        "count": 14
+      },
+      "1": {
+        "type": "waiting",
+        "count": 16
+      },
+      "2": {
+        "type": "waiting",
+        "count": 4
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "19": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "na"
+      },
+      "2": {
+        "type": "waiting",
+        "count": 1
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "available",
+        "count": 2
+      },
+      "5": {
+        "type": "available",
+        "count": 3
+      }
+    },
+    "20": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "waiting",
+        "count": 3
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "available",
+        "count": 3
+      }
+    },
+    "21": {
+      "0": {
+        "type": "available",
+        "count": 2
+      },
+      "1": {
+        "type": "waiting",
+        "count": 2
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "available",
+        "count": 1
+      },
+      "5": {
+        "type": "available",
+        "count": 1
+      }
+    },
+    "22": {
+      "0": {
+        "type": "waiting",
+        "count": 2
+      },
+      "1": {
+        "type": "na"
+      },
+      "2": {
+        "type": "waiting",
+        "count": 1
+      },
+      "3": {
+        "type": "available",
+        "count": 1
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "23": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "waiting",
+        "count": 1
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "24": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "na"
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "25": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "na"
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "available",
+        "count": 2
+      },
+      "4": {
+        "type": "available",
+        "count": 10
+      },
+      "5": {
+        "type": "available",
+        "count": 10
+      }
+    },
+    "26": {
+      "0": {
+        "type": "available",
+        "count": 2
+      },
+      "1": {
+        "type": "na"
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "27": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "waiting",
+        "count": 1
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "28": {
+      "0": {
+        "type": "waiting",
+        "count": 1
+      },
+      "1": {
+        "type": "waiting",
+        "count": 3
+      },
+      "2": {
+        "type": "waiting",
+        "count": 1
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "29": {
+      "0": {
+        "type": "waiting",
+        "count": 2
+      },
+      "1": {
+        "type": "na"
+      },
+      "2": {
+        "type": "available",
+        "count": 2
+      },
+      "3": {
+        "type": "waiting",
+        "count": 1
+      },
+      "4": {
+        "type": "available",
+        "count": 1
+      },
+      "5": {
+        "type": "available",
+        "count": 1
+      }
+    },
+    "30": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "waiting",
+        "count": 3
+      },
+      "2": {
+        "type": "waiting",
+        "count": 3
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "available",
+        "count": 2
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "31": {
+      "0": {
+        "type": "available",
+        "count": 1
+      },
+      "1": {
+        "type": "waiting",
+        "count": 2
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "waiting",
+        "count": 1
+      },
+      "4": {
+        "type": "available",
+        "count": 1
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "32": {
+      "0": {
+        "type": "available",
+        "count": 3
+      },
+      "1": {
+        "type": "waiting",
+        "count": 3
+      },
+      "2": {
+        "type": "available",
+        "count": 1
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "waiting",
+        "count": 1
+      },
+      "5": {
+        "type": "available",
+        "count": 2
+      }
+    },
+    "33": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "na"
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "34": {
+      "0": {
+        "type": "waiting",
+        "count": 2
+      },
+      "1": {
+        "type": "waiting",
+        "count": 1
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "35": {
+      "0": {
+        "type": "waiting",
+        "count": 2
+      },
+      "1": {
+        "type": "waiting",
+        "count": 8
+      },
+      "2": {
+        "type": "waiting",
+        "count": 1
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "36": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "na"
+      },
+      "2": {
+        "type": "waiting",
+        "count": 2
+      },
+      "3": {
+        "type": "waiting",
+        "count": 1
+      },
+      "4": {
+        "type": "available",
+        "count": 1
+      },
+      "5": {
+        "type": "available",
+        "count": 4
+      }
+    },
+    "37": {
+      "0": {
+        "type": "waiting",
+        "count": 2
+      },
+      "1": {
+        "type": "waiting",
+        "count": 6
+      },
+      "2": {
+        "type": "waiting",
+        "count": 1
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "waiting",
+        "count": 1
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "38": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "waiting",
+        "count": 2
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "39": {
+      "0": {
+        "type": "available",
+        "count": 1
+      },
+      "1": {
+        "type": "waiting",
+        "count": 4
+      },
+      "2": {
+        "type": "waiting",
+        "count": 1
+      },
+      "3": {
+        "type": "available",
+        "count": 1
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "available",
+        "count": 3
+      }
+    },
+    "40": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "na"
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "waiting",
+        "count": 1
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "available",
+        "count": 1
+      }
+    },
+    "41": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "waiting",
+        "count": 2
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "42": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "na"
+      },
+      "2": {
+        "type": "waiting",
+        "count": 3
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "43": {
+      "0": {
+        "type": "waiting",
+        "count": 4
+      },
+      "1": {
+        "type": "waiting",
+        "count": 9
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "44": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "na"
+      },
+      "2": {
+        "type": "waiting",
+        "count": 2
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "available",
+        "count": 1
+      }
+    },
+    "45": {
+      "0": {
+        "type": "waiting",
+        "count": 9
+      },
+      "1": {
+        "type": "waiting",
+        "count": 12
+      },
+      "2": {
+        "type": "waiting",
+        "count": 2
+      },
+      "3": {
+        "type": "waiting",
+        "count": 5
+      },
+      "4": {
+        "type": "waiting",
+        "count": 1
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "46": {
+      "0": {
+        "type": "waiting",
+        "count": 1
+      },
+      "1": {
+        "type": "waiting",
+        "count": 4
+      },
+      "2": {
+        "type": "available",
+        "count": 1
+      },
+      "3": {
+        "type": "waiting",
+        "count": 5
+      },
+      "4": {
+        "type": "available",
+        "count": 1
+      },
+      "5": {
+        "type": "waiting",
+        "count": 1
+      }
+    },
+    "47": {
+      "0": {
+        "type": "waiting",
+        "count": 4
+      },
+      "1": {
+        "type": "waiting",
+        "count": 12
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "available",
+        "count": 1
+      },
+      "4": {
+        "type": "waiting",
+        "count": 1
+      },
+      "5": {
+        "type": "waiting",
+        "count": 2
+      }
+    },
+    "48": {
+      "0": {
+        "type": "waiting",
+        "count": 2
+      },
+      "1": {
+        "type": "waiting",
+        "count": 7
+      },
+      "2": {
+        "type": "waiting",
+        "count": 1
+      },
+      "3": {
+        "type": "available",
+        "count": 1
+      },
+      "4": {
+        "type": "available",
+        "count": 1
+      },
+      "5": {
+        "type": "waiting",
+        "count": 1
+      }
+    },
+    "49": {
+      "0": {
+        "type": "waiting",
+        "count": 1
+      },
+      "1": {
+        "type": "na"
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "waiting",
+        "count": 1
+      },
+      "5": {
+        "type": "available",
+        "count": 3
+      }
+    },
+    "50": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "waiting",
+        "count": 1
+      },
+      "2": {
+        "type": "waiting",
+        "count": 1
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "51": {
+      "0": {
+        "type": "waiting",
+        "count": 2
+      },
+      "1": {
+        "type": "waiting",
+        "count": 5
+      },
+      "2": {
+        "type": "waiting",
+        "count": 1
+      },
+      "3": {
+        "type": "waiting",
+        "count": 2
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "available",
+        "count": 1
+      }
+    },
+    "52": {
+      "0": {
+        "type": "waiting",
+        "count": 2
+      },
+      "1": {
+        "type": "waiting",
+        "count": 6
+      },
+      "2": {
+        "type": "waiting",
+        "count": 1
+      },
+      "3": {
+        "type": "waiting",
+        "count": 1
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "53": {
+      "0": {
+        "type": "waiting",
+        "count": 3
+      },
+      "1": {
+        "type": "waiting",
+        "count": 2
+      },
+      "2": {
+        "type": "waiting",
+        "count": 2
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "available",
+        "count": 1
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "54": {
+      "0": {
+        "type": "waiting",
+        "count": 4
+      },
+      "1": {
+        "type": "waiting",
+        "count": 10
+      },
+      "2": {
+        "type": "waiting",
+        "count": 5
+      },
+      "3": {
+        "type": "waiting",
+        "count": 4
+      },
+      "4": {
+        "type": "waiting",
+        "count": 2
+      },
+      "5": {
+        "type": "waiting",
+        "count": 1
+      }
+    },
+    "55": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "waiting",
+        "count": 2
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "56": {
+      "0": {
+        "type": "waiting",
+        "count": 2
+      },
+      "1": {
+        "type": "waiting",
+        "count": 2
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "57": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "na"
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "waiting",
+        "count": 1
+      },
+      "5": {
+        "type": "available",
+        "count": 3
+      }
+    },
+    "58": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "waiting",
+        "count": 3
+      },
+      "2": {
+        "type": "available",
+        "count": 1
+      },
+      "3": {
+        "type": "waiting",
+        "count": 2
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "59": {
+      "0": {
+        "type": "waiting",
+        "count": 3
+      },
+      "1": {
+        "type": "waiting",
+        "count": 2
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "waiting",
+        "count": 3
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "available",
+        "count": 1
+      }
+    },
+    "60": {
+      "0": {
+        "type": "waiting",
+        "count": 5
+      },
+      "1": {
+        "type": "waiting",
+        "count": 1
+      },
+      "2": {
+        "type": "waiting",
+        "count": 2
+      },
+      "3": {
+        "type": "waiting",
+        "count": 2
+      },
+      "4": {
+        "type": "available",
+        "count": 3
+      },
+      "5": {
+        "type": "available",
+        "count": 4
+      }
+    },
+    "61": {
+      "0": {
+        "type": "waiting",
+        "count": 2
+      },
+      "1": {
+        "type": "waiting",
+        "count": 7
+      },
+      "2": {
+        "type": "waiting",
+        "count": 1
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "waiting",
+        "count": 1
+      },
+      "5": {
+        "type": "available",
+        "count": 1
+      }
+    },
+    "62": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "waiting",
+        "count": 6
+      },
+      "2": {
+        "type": "waiting",
+        "count": 1
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "waiting",
+        "count": 2
+      },
+      "5": {
+        "type": "waiting",
+        "count": 1
+      }
+    },
+    "63": {
+      "0": {
+        "type": "waiting",
+        "count": 1
+      },
+      "1": {
+        "type": "waiting",
+        "count": 3
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "waiting",
+        "count": 1
+      },
+      "4": {
+        "type": "available",
+        "count": 1
+      },
+      "5": {
+        "type": "available",
+        "count": 1
+      }
+    },
+    "64": {
+      "0": {
+        "type": "waiting",
+        "count": 4
+      },
+      "1": {
+        "type": "waiting",
+        "count": 6
+      },
+      "2": {
+        "type": "waiting",
+        "count": 1
+      },
+      "3": {
+        "type": "waiting",
+        "count": 2
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "65": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "na"
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "66": {
+      "0": {
+        "type": "waiting",
+        "count": 5
+      },
+      "1": {
+        "type": "waiting",
+        "count": 6
+      },
+      "2": {
+        "type": "waiting",
+        "count": 1
+      },
+      "3": {
+        "type": "waiting",
+        "count": 1
+      },
+      "4": {
+        "type": "available",
+        "count": 2
+      },
+      "5": {
+        "type": "waiting",
+        "count": 1
+      }
+    },
+    "67": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "na"
+      },
+      "2": {
+        "type": "waiting",
+        "count": 1
+      },
+      "3": {
+        "type": "available",
+        "count": 1
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "available",
+        "count": 1
+      }
+    },
+    "68": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "waiting",
+        "count": 5
+      },
+      "2": {
+        "type": "waiting",
+        "count": 1
+      },
+      "3": {
+        "type": "waiting",
+        "count": 4
+      },
+      "4": {
+        "type": "available",
+        "count": 2
+      },
+      "5": {
+        "type": "available",
+        "count": 5
+      }
+    },
+    "69": {
+      "0": {
+        "type": "waiting",
+        "count": 4
+      },
+      "1": {
+        "type": "waiting",
+        "count": 4
+      },
+      "2": {
+        "type": "waiting",
+        "count": 5
+      },
+      "3": {
+        "type": "waiting",
+        "count": 4
+      },
+      "4": {
+        "type": "waiting",
+        "count": 5
+      },
+      "5": {
+        "type": "waiting",
+        "count": 5
+      }
+    },
+    "70": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "na"
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "waiting",
+        "count": 5
+      },
+      "4": {
+        "type": "waiting",
+        "count": 5
+      },
+      "5": {
+        "type": "waiting",
+        "count": 3
+      }
+    },
+    "71": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "na"
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "waiting",
+        "count": 16
+      },
+      "4": {
+        "type": "waiting",
+        "count": 5
+      },
+      "5": {
+        "type": "waiting",
+        "count": 8
+      }
+    },
+    "72": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "na"
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "waiting",
+        "count": 7
+      },
+      "4": {
+        "type": "waiting",
+        "count": 10
+      },
+      "5": {
+        "type": "waiting",
+        "count": 1
+      }
+    },
+    "73": {
+      "0": {
+        "type": "available",
+        "count": 2
+      },
+      "1": {
+        "type": "waiting",
+        "count": 2
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "74": {
+      "0": {
+        "type": "available",
+        "count": 2
+      },
+      "1": {
+        "type": "waiting",
+        "count": 1
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "75": {
+      "0": {
+        "type": "available",
+        "count": 4
+      },
+      "1": {
+        "type": "na"
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "76": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "na"
+      },
+      "2": {
+        "type": "available",
+        "count": 1
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "77": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "na"
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "78": {
+      "0": {
+        "type": "available",
+        "count": 2
+      },
+      "1": {
+        "type": "na"
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "79": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "na"
+      },
+      "2": {
+        "type": "available",
+        "count": 2
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "80": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "waiting",
+        "count": 1
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "81": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "na"
+      },
+      "2": {
+        "type": "available",
+        "count": 2
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "82": {
+      "0": {
+        "type": "available",
+        "count": 2
+      },
+      "1": {
+        "type": "na"
+      },
+      "2": {
+        "type": "available",
+        "count": 1
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "83": {
+      "0": {
+        "type": "available",
+        "count": 3
+      },
+      "1": {
+        "type": "na"
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "84": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "na"
+      },
+      "2": {
+        "type": "waiting",
+        "count": 1
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "85": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "waiting",
+        "count": 2
+      },
+      "2": {
+        "type": "available",
+        "count": 1
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "86": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "na"
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "87": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "na"
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "88": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "na"
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "89": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "na"
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "90": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "na"
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "91": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "waiting",
+        "count": 1
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "92": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "waiting",
+        "count": 1
+      },
+      "2": {
+        "type": "available",
+        "count": 2
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "93": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "waiting",
+        "count": 4
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "94": {
+      "0": {
+        "type": "waiting",
+        "count": 1
+      },
+      "1": {
+        "type": "waiting",
+        "count": 2
+      },
+      "2": {
+        "type": "available",
+        "count": 2
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "95": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "na"
+      },
+      "2": {
+        "type": "available",
+        "count": 1
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "96": {
+      "0": {
+        "type": "waiting",
+        "count": 2
+      },
+      "1": {
+        "type": "waiting",
+        "count": 1
+      },
+      "2": {
+        "type": "waiting",
+        "count": 1
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "97": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "waiting",
+        "count": 1
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "98": {
+      "0": {
+        "type": "na"
+      },
+      "1": {
+        "type": "waiting",
+        "count": 1
+      },
+      "2": {
+        "type": "waiting",
+        "count": 1
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    },
+    "99": {
+      "0": {
+        "type": "waiting",
+        "count": 2
+      },
+      "1": {
+        "type": "waiting",
+        "count": 1
+      },
+      "2": {
+        "type": "na"
+      },
+      "3": {
+        "type": "na"
+      },
+      "4": {
+        "type": "na"
+      },
+      "5": {
+        "type": "na"
+      }
+    }
+  }
+}
