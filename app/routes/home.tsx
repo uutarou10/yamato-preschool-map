@@ -1,5 +1,5 @@
 import type { Feature, Polygon } from "geojson";
-import { Info } from "lucide-react";
+import { Baby, Info } from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Map, { Layer, Marker, Source } from "react-map-gl/maplibre";
 import { useSearchParams } from "react-router";
@@ -406,7 +406,10 @@ export default function Home() {
     <div className="flex flex-col w-screen h-screen">
       <nav className="h-14 flex-shrink-0 bg-white border-b border-gray-200 flex items-center px-4 z-30 shadow-sm">
         <div className="flex-1 flex items-baseline gap-2">
-          <h1 className="text-base font-bold">大和市 保育園マップ</h1>
+          <h1 className="text-base font-bold flex items-center gap-1.5">
+            <Baby size={18} className="text-cyan-600" />
+            大和市 保育園マップ
+          </h1>
           {preschoolsData && (
             <span className="text-xs text-gray-400">
               最終更新: {formatLastUpdated(preschoolsData.lastUpdated)}
