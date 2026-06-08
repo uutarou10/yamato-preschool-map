@@ -1,5 +1,6 @@
 import type { Feature, Polygon } from "geojson";
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { Info } from "lucide-react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Map, { Layer, Marker, Source } from "react-map-gl/maplibre";
 import { useSearchParams } from "react-router";
 import type { Route } from "./+types/home";
@@ -74,6 +75,12 @@ function buildMask(boundary: Feature<Polygon>): Feature<Polygon> {
   };
 }
 
+// "2026-07" → "2026/07"、"2025-05-01" や "2025-05-01T..." → "2025/05/01"
+function formatLastUpdated(dateStr: string): string {
+  const [datePart] = dateStr.split("T");
+  return datePart.replaceAll("-", "/");
+}
+
 // URLクエリの `?age=0&age=1` を AGE_KEYS 順に正規化して取得する
 function parseAges(searchParams: URLSearchParams): AgeKey[] {
   const selected = new Set(searchParams.getAll("age"));
@@ -111,6 +118,88 @@ function getPinLabel(preschool: Preschool, selectedAges: AgeKey[]): string | nul
 }
 
 // ─── Sub-components ──────────────────────────────────────────────────────────
+
+function InfoDialog({ dialogRef }: { dialogRef: React.RefObject<HTMLDialogElement | null> }) {
+  return (
+    <dialog
+      ref={dialogRef}
+      className="m-auto rounded-xl shadow-2xl p-6 w-full max-w-md backdrop:bg-black/40"
+      onClick={(e) => {
+        if (e.target === e.currentTarget) e.currentTarget.close();
+      }}
+    >
+      <div className="flex justify-between items-start mb-4">
+        <h2 className="text-base font-bold">このサイトについて</h2>
+        <button
+          type="button"
+          onClick={() => dialogRef.current?.close()}
+          aria-label="閉じる"
+          className="ml-2 flex-shrink-0 text-gray-400 hover:text-gray-600"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" className="w-5 h-5">
+            <path d="M6.28 5.22a.75.75 0 00-1.06 1.06L8.94 10l-3.72 3.72a.75.75 0 101.06 1.06L10 11.06l3.72 3.72a.75.75 0 101.06-1.06L11.06 10l3.72-3.72a.75.75 0 00-1.06-1.06L10 8.94 6.28 5.22z" />
+          </svg>
+        </button>
+      </div>
+      <div className="text-sm text-gray-700 space-y-3">
+        <p>神奈川県大和市の保育園の空き状況を地図上で確認することができます。</p>
+        <p>
+          本サイトは一般の有志によるものです。大和市や各保育園とは関係ありません。本サイトに関する問い合わせを市や保育園に行わないようにお願いいたします。
+        </p>
+        <p>
+          本サイトは以下の情報を収集し利用しております。情報に誤りがある場合がございますので、正確な情報は下記ページ等の一次情報をご確認ください。
+        </p>
+        <div>
+          <p className="font-medium mb-1">情報取得元</p>
+          <ul className="space-y-1 list-disc list-inside">
+            <li>
+              <a
+                href="https://www.city.yamato.lg.jp/section/ehon_no_machi/index.html"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-blue-500 underline hover:text-blue-700"
+              >
+                子育て大国大和市（大和市公式サイト）
+              </a>
+              <ul className="list-disc list-inside ml-4 mt-1 space-y-1">
+                <li>
+                  <a
+                    href="https://www.city.yamato.lg.jp/section/ehon_no_machi/public/download/ukeirekanou.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-blue-500 underline hover:text-blue-700"
+                  >
+                    保育所等受入可能児童数
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://www.city.yamato.lg.jp/section/ehon_no_machi/public/download/202605horyujidousaisinn.xlsx"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-blue-500 underline hover:text-blue-700"
+                  >
+                    保育所等保留児童数
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://www.city.yamato.lg.jp/section/ehon_no_machi/purpose/O/O00004.html"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-blue-500 underline hover:text-blue-700"
+                  >
+                    認可保育園の一覧
+                  </a>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </dialog>
+  );
+}
 
 function PinIcon({ color, label }: { color: string; label: string | null }) {
   const fontSize = label && label.length > 1 ? 10 : 13;
@@ -265,7 +354,7 @@ function BottomSheet({ preschool, onClose }: { preschool: Preschool; onClose: ()
 
 function FloatingCard({ preschool, onClose }: { preschool: Preschool; onClose: () => void }) {
   return (
-    <div className="hidden md:block fixed top-4 right-4 z-20 bg-white rounded-xl shadow-xl p-5 w-72">
+    <div className="hidden md:block fixed top-[72px] right-4 z-20 bg-white rounded-xl shadow-xl p-5 w-72">
       <DetailContent preschool={preschool} onClose={onClose} />
     </div>
   );
@@ -278,6 +367,7 @@ export default function Home() {
   const [preschoolsData, setPreschoolsData] = useState<PreschoolsData | null>(null);
   const [boundary, setBoundary] = useState<Feature<Polygon> | null>(null);
   const [selectedPreschool, setSelectedPreschool] = useState<Preschool | null>(null);
+  const infoDialogRef = useRef<HTMLDialogElement>(null);
 
   const selectedAges = parseAges(searchParams);
 
@@ -313,7 +403,27 @@ export default function Home() {
   const preschools = preschoolsData?.preschools ?? [];
 
   return (
-    <div className="w-screen h-screen">
+    <div className="flex flex-col w-screen h-screen">
+      <nav className="h-14 flex-shrink-0 bg-white border-b border-gray-200 flex items-center px-4 z-30 shadow-sm">
+        <div className="flex-1 flex items-baseline gap-2">
+          <h1 className="text-base font-bold">大和市 保育園マップ</h1>
+          {preschoolsData && (
+            <span className="text-xs text-gray-400">
+              最終更新: {formatLastUpdated(preschoolsData.lastUpdated)}
+            </span>
+          )}
+        </div>
+        <button
+          type="button"
+          onClick={() => infoDialogRef.current?.showModal()}
+          aria-label="このサイトについて"
+          className="text-gray-500 hover:text-gray-700 p-1.5 rounded-lg hover:bg-gray-100 transition-colors"
+        >
+          <Info size={20} />
+        </button>
+      </nav>
+      <InfoDialog dialogRef={infoDialogRef} />
+      <div className="flex-1">
       <Map
         initialViewState={{ bounds: YAMATO_BOUNDS, fitBoundsOptions: { padding: 48 } }}
         style={{ width: "100%", height: "100%" }}
@@ -352,6 +462,7 @@ export default function Home() {
           </Marker>
         ))}
       </Map>
+      </div>
 
       {/* 年齢フィルター: モバイル（下部固定） */}
       <div className="md:hidden fixed bottom-0 left-0 right-0 z-20 bg-white border-t border-gray-200 px-4 py-3">
@@ -373,7 +484,7 @@ export default function Home() {
       </div>
 
       {/* 年齢フィルター: デスクトップ（左上固定） */}
-      <div className="hidden md:block fixed top-4 left-4 z-20 bg-white rounded-xl shadow-xl p-4">
+      <div className="hidden md:block fixed top-[72px] left-4 z-20 bg-white rounded-xl shadow-xl p-4">
         <p className="text-xs text-gray-500 mb-2">年齢で絞り込む（複数選択可）</p>
         <div className="flex gap-1.5">
           {AGE_KEYS.map((age) => (
@@ -411,11 +522,11 @@ export default function Home() {
           return (
             <>
               {/* モバイル: 左上 */}
-              <div className="md:hidden fixed top-4 left-4 z-20">
+              <div className="md:hidden fixed top-[72px] left-4 z-20">
                 <LegendBox items={legendItems} />
               </div>
               {/* デスクトップ: フィルターの下 */}
-              <div className="hidden md:block fixed top-32 left-4 z-20">
+              <div className="hidden md:block fixed top-[184px] left-4 z-20">
                 <LegendBox items={legendItems} />
               </div>
             </>
